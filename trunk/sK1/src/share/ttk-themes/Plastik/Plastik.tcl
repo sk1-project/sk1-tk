@@ -1,14 +1,14 @@
 # Plastik.tcl - Pixmap & icon theme for sK1.
 #
 #  This theme is specialized and not recommended for general 
-#  use with Tile & Tk
+#  use with Ttk
 #
 #  Copyright (c) 2004 Googie
 #  Copyright (c) 2004 Pat Thoyts <patthoyts@users.sourceforge.net>
-#  Copyright (c) 2006 Igor E. Novikov  <igor_n@users.sourceforge.net>
+#  Copyright (c) 2006 Igor E. Novikov  <igor.e.novikov@gmail.com>
 
 
-package require Tk 8.4;                 # minimum version for Tile
+package require Tk 8.4;                 # minimum version for Ttk
 
 namespace eval ttk {
     namespace eval theme {
