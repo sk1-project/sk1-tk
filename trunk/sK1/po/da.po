@@ -1,0 +1,3465 @@
+# Danish messages for sketch.
+# Copyright (C) 2002 Free Software Foundation, Inc.
+# Keld Simonsen <keld@dkuug.dk>, 2002
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: sketch 0.6.14pre1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2010-05-27 22:25+0200\n"
+"PO-Revision-Date: 2010-05-27 22:51+0100\n"
+"Last-Translator: Igor E.Novikov <igor.e.novikov@gmail.com>\n"
+"Language-Team: Danish <dansk@klid.dk>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/app/Graphics/arrow.py:81
+#, python-format
+msgid "%s is not an arrow definition file"
+msgstr "%s er ikke en píl-definitionsfil"
+
+#: src/app/Graphics/arrow.py:94
+#, python-format
+msgid ""
+"Error trying to read arrows from %s\n"
+"Using builtin defaults"
+msgstr ""
+"Fejl ved forsøg på at læse pile fra %s\n"
+"Bruger indbyggede standardpile"
+
+#: src/app/Graphics/bezier.py:186
+#, python-format
+msgid "PolyBezier (%(nodes)d nodes in %(paths)d paths)"
+msgstr "PolyBezier (%(nodes)d noder i %(paths)d slynger)"
+
+#: src/app/Graphics/bezier.py:262
+msgid "Create Curve"
+msgstr "Opret kurve"
+
+#: src/app/Graphics/bezier.py:334
+msgid "Create Poly-Line"
+msgstr "Opret polylinje"
+
+#: src/app/Graphics/bezier.py:460
+msgid "Select All Nodes"
+msgstr "Markér alle noder"
+
+#: src/app/Graphics/bezier.py:777
+#, python-format
+msgid "%d nodes in PolyBezier"
+msgstr "%d noder i PolyBezier"
+
+#: src/app/Graphics/bezier.py:786
+msgid "PolyBezier"
+msgstr "PolyBezier"
+
+#: src/app/Graphics/bezier.py:788
+msgid "First node of PolyBezier"
+msgstr "Første node i PolyBezier"
+
+#: src/app/Graphics/bezier.py:790
+msgid "Last node of PolyBezier"
+msgstr "Sidste node i PolyBezier"
+
+#: src/app/Graphics/bezier.py:792
+msgid "1 node of PolyBezier"
+msgstr "1 node i PolyBezier"
+
+#: src/app/Graphics/bezier.py:795
+#, python-format
+msgid "Point on curve at position %.2f"
+msgstr "Punkt på kurven ved position %.2f"
+
+#: src/app/Graphics/bezier.py:798
+msgid "No Node of PolyBezier"
+msgstr "Ingen node i PolyBezier"
+
+#: src/app/Graphics/bezier.py:849
+msgid "Cut Curve"
+msgstr "Klip kurve ud"
+
+#: src/app/Graphics/bezier.py:932
+msgid "Close Nodes"
+msgstr "Luk noder"
+
+#: src/app/Graphics/bezier.py:942
+msgid "Angle"
+msgstr "Vinkel"
+
+#: src/app/Graphics/bezier.py:943
+msgid "Smooth"
+msgstr "Blød"
+
+#: src/app/Graphics/bezier.py:944
+msgid "Symmetrical"
+msgstr "Symmetrisk"
+
+#: src/app/Graphics/bezier.py:959
+msgid "Curve->Line"
+msgstr "Kurve->Linje"
+
+#: src/app/Graphics/bezier.py:974
+msgid "Line->Curve"
+msgstr "Linje->Kurve"
+
+#: src/app/Graphics/bezier.py:996
+msgid "Delete Nodes"
+msgstr "Fjern noder"
+
+#: src/app/Graphics/bezier.py:1013
+msgid "Insert Nodes"
+msgstr "Indsæt noder"
+
+#: src/app/Graphics/blendgroup.py:115
+#, python-format
+msgid "Interpolation with %d steps"
+msgstr "Interpolation med %d trin"
+
+#: src/app/Graphics/blendgroup.py:336
+#, python-format
+msgid "BlendGroup with %d control objects"
+msgstr "BlendGroup med %d kontrolobjekter"
+
+#: src/app/Graphics/color.py:315
+msgid "Registration Black ("
+msgstr ""
+
+#: src/app/Graphics/color.py:386
+msgid "I can't alloc all needed colors. I'll use a private colormap"
+msgstr "Jeg kan ikke allokere alle farver som behøves. Jeg vil bruge et privat farvekort"
+
+#: src/app/Graphics/compound.py:252
+#, python-format
+msgid "Compound with %d objects"
+msgstr "Sammensætning med %d objekter"
+
+#: src/app/Graphics/dashes.py:35
+#, python-format
+msgid "%s is not dashes file"
+msgstr "%s er ingen stregfil"
+
+#: src/app/Graphics/dashes.py:38
+#, python-format
+msgid ""
+"Error trying to read dashes from %s\n"
+"Using builtin defaults"
+msgstr ""
+"Fejl ved forsøg på at læse streg fra %s\n"
+"Bruger indbyggede standardstreger"
+
+#: src/app/Graphics/document.py:83
+msgid "Guide Lines"
+msgstr "Trådlinjer"
+
+#: src/app/Graphics/document.py:85
+#: src/app/Graphics/document.py:143
+#, fuzzy
+msgid "MasterLayer 1"
+msgstr "Lag 1"
+
+#: src/app/Graphics/document.py:91
+#: src/app/Graphics/document.py:184
+#: src/app/Graphics/document.py:339
+msgid "Layer 1"
+msgstr "Lag 1"
+
+#: src/app/Graphics/document.py:119
+#, python-format
+msgid "Layer %d"
+msgstr "Lag %d"
+
+#: src/app/Graphics/document.py:314
+#, python-format
+msgid "Saving page %u of %u"
+msgstr ""
+
+#: src/app/Graphics/document.py:321
+#, python-format
+msgid "Saving page %u of %u, layer %u of %u"
+msgstr ""
+
+#: src/app/Graphics/document.py:642
+#: src/app/Scripting/wrapper.py:115
+msgid "Create Object"
+msgstr "Opret objekt"
+
+#: src/app/Graphics/document.py:1425
+msgid "Add Style"
+msgstr "Tilføj stíl"
+
+#: src/app/Graphics/document.py:1436
+msgid "Set Properties"
+msgstr "Sæt egenskaber"
+
+#: src/app/Graphics/document.py:1466
+#: src/app/UI/mainwindow.py:850
+msgid "Delete"
+msgstr "Fjern"
+
+#: src/app/Graphics/document.py:1502
+msgid "Move To Top"
+msgstr "Flyt til toppen"
+
+#: src/app/Graphics/document.py:1505
+msgid "Move To Bottom"
+msgstr "Flyt til bunden"
+
+#: src/app/Graphics/document.py:1508
+msgid "Lower"
+msgstr "Sænk"
+
+#: src/app/Graphics/document.py:1511
+msgid "Raise"
+msgstr "Løft"
+
+#: src/app/Graphics/document.py:1515
+#, python-format
+msgid "Move Selection to `%s'"
+msgstr "Flyt markeringen til \"%s\""
+
+#: src/app/Graphics/document.py:1572
+#: src/app/UI/mainwindow.py:801
+#: src/app/UI/ttk_ext.py:33
+msgid "Cut"
+msgstr "Klip ud"
+
+#: src/app/Graphics/document.py:1592
+#: src/app/Graphics/document.py:1597
+#: src/app/UI/mainwindow.py:858
+#: src/app/UI/mainwindow.py:859
+msgid "Duplicate"
+msgstr "Duplikér"
+
+#: src/app/Graphics/document.py:1630
+msgid "Create Group"
+msgstr "Opret gruppe"
+
+#: src/app/Graphics/document.py:1651
+#: src/app/UI/context/group_panel.py:23
+msgid "Ungroup"
+msgstr "Afgruppér"
+
+#: src/app/Graphics/document.py:1681
+#: src/app/UI/mainwindow.py:881
+#: src/app/UI/context/group_panel.py:25
+#, fuzzy
+msgid "Ungroup All"
+msgstr "Afgruppér"
+
+#: src/app/Graphics/document.py:1701
+msgid "Modify&Copy"
+msgstr ""
+
+#: src/app/Graphics/document.py:1709
+#: src/app/UI/mainwindow.py:874
+msgid "Create Mask Group"
+msgstr "Opret maskegruppe"
+
+#: src/app/Graphics/document.py:1741
+msgid "Transform"
+msgstr "Forvandl"
+
+#: src/app/Graphics/document.py:1744
+msgid "Translate"
+msgstr "Oversæt"
+
+#: src/app/Graphics/document.py:1748
+#: src/app/UI/mainwindow.py:873
+msgid "Remove Transformation"
+msgstr "Fjern transformering"
+
+#: src/app/Graphics/document.py:1760
+msgid "Align Objects"
+msgstr "Justér objekt"
+
+#: src/app/Graphics/document.py:1798
+#: src/app/UI/mainwindow.py:866
+msgid "Abut Horizontal"
+msgstr "Vandret grænse"
+
+#: src/app/Graphics/document.py:1823
+#: src/app/UI/mainwindow.py:867
+msgid "Abut Vertical"
+msgstr "Lodret grænse"
+
+#: src/app/Graphics/document.py:1856
+#: src/app/UI/mainwindow.py:869
+msgid "Flip Horizontal"
+msgstr "Vend vandret"
+
+#: src/app/Graphics/document.py:1863
+#: src/app/UI/mainwindow.py:870
+msgid "Flip Vertical"
+msgstr "Vend lodret"
+
+#: src/app/Graphics/document.py:1868
+msgid "Flip Both"
+msgstr "Vend begge veje"
+
+#: src/app/Graphics/document.py:1882
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:206
+#, fuzzy
+msgid "Rotation"
+msgstr "Rotationer"
+
+#: src/app/Graphics/document.py:1901
+#: src/app/UI/pluginpanels/transform/move_plugin.py:31
+msgid "Move"
+msgstr ""
+
+#: src/app/Graphics/document.py:1915
+#, fuzzy
+msgid "Move&Copy"
+msgstr "Kopiér"
+
+# src/menus.c:280
+#: src/app/Graphics/document.py:1949
+#: src/app/UI/pluginpanels/transform/scale_plugin.py:178
+#, fuzzy
+msgid "Scale"
+msgstr "Gem"
+
+#: src/app/Graphics/document.py:2023
+#: src/app/UI/pluginpanels/effects/blend_plugin.py:24
+msgid "Blend"
+msgstr "Farvetoning"
+
+#: src/app/Graphics/document.py:2032
+msgid "I can't blend the selected objects"
+msgstr "Jeg kan ikke farvetone de markerede objekter"
+
+#: src/app/Graphics/document.py:2056
+#: src/app/UI/mainwindow.py:872
+msgid "Cancel Blend"
+msgstr "Afbryd farvetoning"
+
+#: src/app/Graphics/document.py:2084
+#: src/app/UI/mainwindow.py:875
+msgid "Create Path Text"
+msgstr "Opret slyngetekst"
+
+#: src/app/Graphics/document.py:2111
+#: src/app/UI/mainwindow.py:876
+msgid "Create Clone"
+msgstr "Opret klon"
+
+#: src/app/Graphics/document.py:2142
+#: src/app/UI/mainwindow.py:863
+msgid "Combine Beziers"
+msgstr "Kombinér Bezierkurver"
+
+#: src/app/Graphics/document.py:2163
+#: src/app/UI/mainwindow.py:864
+msgid "Split Beziers"
+msgstr "Opdel Bezierkurver"
+
+#: src/app/Graphics/document.py:2194
+#: src/app/UI/mainwindow.py:862
+msgid "Convert To Curve"
+msgstr "Konvertér til kurver"
+
+#: src/app/Graphics/document.py:2260
+#, fuzzy
+msgid "Convert Image"
+msgstr "Invertér billede"
+
+#: src/app/Graphics/document.py:2287
+#: src/app/UI/mainwindow.py:898
+msgid "Invert Image"
+msgstr "Invertér billede"
+
+#: src/app/Graphics/document.py:2300
+#: src/app/UI/dialogs/gotopagedlg.py:25
+msgid "Go to page"
+msgstr ""
+
+#: src/app/Graphics/document.py:2322
+#, fuzzy
+msgid "Insert Pages"
+msgstr "Indsæt noder"
+
+#: src/app/Graphics/document.py:2324
+#, fuzzy
+msgid "Insert Page"
+msgstr "Invertér billede"
+
+#: src/app/Graphics/document.py:2355
+#, fuzzy
+msgid "Delete Page"
+msgstr "Fjern lag"
+
+#: src/app/Graphics/document.py:2442
+msgid "Select Layer"
+msgstr "Vælg lag"
+
+#: src/app/Graphics/document.py:2454
+msgid "Change Layer State"
+msgstr "Ændr lagtilstand"
+
+#: src/app/Graphics/document.py:2472
+msgid "Set Layer Outline Color"
+msgstr "Sæt lagrammefarve"
+
+#: src/app/Graphics/document.py:2484
+msgid "Rename Layer"
+msgstr "Skift navn på lag"
+
+#: src/app/Graphics/document.py:2496
+msgid "Append Layer"
+msgstr "Tilføj lag"
+
+#: src/app/Graphics/document.py:2510
+#: src/app/Graphics/layer.py:42
+msgid "New Layer"
+msgstr "Nyt lag"
+
+#: src/app/Graphics/document.py:2566
+msgid "Move Layer Up"
+msgstr "Flyt lag opad"
+
+#: src/app/Graphics/document.py:2577
+msgid "Move Layer Down"
+msgstr "Flyt lag nedad"
+
+#: src/app/Graphics/document.py:2618
+msgid "Delete Layer"
+msgstr "Fjern lag"
+
+#: src/app/Graphics/document.py:2681
+#: src/app/UI/mainwindow.py:889
+msgid "Update Style"
+msgstr "Opdatér stil"
+
+#: src/app/Graphics/document.py:2720
+#, python-format
+msgid "Create Style %s"
+msgstr "Opret stil %s"
+
+#: src/app/Graphics/document.py:2736
+#, python-format
+msgid "Remove Style %s"
+msgstr "Fjern stil %s"
+
+#: src/app/Graphics/document.py:2790
+msgid "Change Page Layout"
+msgstr "Ændr sidelayout"
+
+#: src/app/Graphics/document.py:2805
+msgid "Set Grid Geometry"
+msgstr "Sæt gittergeometri"
+
+#: src/app/Graphics/document.py:2827
+msgid "Add Guide Line"
+msgstr "Tilføj guidelinje"
+
+#: src/app/Graphics/document.py:2844
+msgid "Delete Guide Line"
+msgstr "Fjern guidelinje"
+
+#: src/app/Graphics/document.py:2858
+msgid "Move Guide Line"
+msgstr "Flyt guidelinje"
+
+#: src/app/Graphics/ellipse.py:113
+msgid "Arc"
+msgstr "Bue"
+
+#: src/app/Graphics/ellipse.py:114
+msgid "Chord"
+msgstr "Korde"
+
+#: src/app/Graphics/ellipse.py:115
+msgid "Pie Slice"
+msgstr "Lagkagestykke"
+
+#: src/app/Graphics/ellipse.py:265
+msgid "Circle radius %(radius)[length], center %(center)[position]"
+msgstr "Cirkelradius %(radius)[length], centrum %(center)[position]"
+
+#: src/app/Graphics/ellipse.py:268
+msgid "Ellipse axes %(axes)[size], center %(center)[position]"
+msgstr "Ellipseakser %(axes)[size], centrum %(center)[position]"
+
+#: src/app/Graphics/ellipse.py:286
+msgid "Create Ellipse"
+msgstr "Opret ellipse"
+
+#: src/app/Graphics/ellipse.py:325
+msgid "Circle %(radius)[length], center %(center)[position]"
+msgstr "Cirkel %(radius)[length], centrum %(center)[position]"
+
+#: src/app/Graphics/ellipse.py:328
+msgid "Ellipse %(size)[size], center %(center)[position]"
+msgstr "Ellipse %(size)[size], centrum %(center)[position]"
+
+#: src/app/Graphics/eps.py:148
+#, python-format
+msgid "EpsFile `%(filename)s' %(width)d x %(height)d at (%(x)d, %(y)d)"
+msgstr "EpsFil \"%(filename)s\" %(width)d × %(height)d ved (%(x)d, %(y)d)"
+
+#: src/app/Graphics/graphics.py:1012
+#, python-format
+msgid ""
+"Cannot load %(font)s:\n"
+"%(text)s"
+msgstr ""
+"Kan ikke indlæse %(font)s:\n"
+"%(text)s"
+
+# src/utils.c:119
+#: src/app/Graphics/graphics.py:1187
+#, python-format
+msgid "Can't create shared memory image: %s"
+msgstr "Kan ikke oprette delt hukommelsesbilled:e %s"
+
+#: src/app/Graphics/group.py:29
+#, python-format
+msgid "Group with %d objects"
+msgstr "Gruppe med %d objekter"
+
+#: src/app/Graphics/guide.py:90
+msgid "Horizontal Guide Line at %(coord)[length]"
+msgstr "Vandret guidelinje ved %(coord)[length]"
+
+#: src/app/Graphics/guide.py:93
+msgid "Vertical Guide Line at %(coord)[length]"
+msgstr "Lodret guidelinje ved %(coord)[length]"
+
+#: src/app/Graphics/image.py:35
+msgid "RGB"
+msgstr ""
+
+#: src/app/Graphics/image.py:36
+msgid "RGBA"
+msgstr ""
+
+#: src/app/Graphics/image.py:37
+#, fuzzy
+msgid "Grayscale"
+msgstr "Lav billede til gråskala"
+
+#: src/app/Graphics/image.py:38
+msgid "CMYK"
+msgstr ""
+
+#: src/app/Graphics/image.py:39
+msgid "Monochrome"
+msgstr ""
+
+#: src/app/Graphics/image.py:40
+msgid "UNSUPPORTED"
+msgstr ""
+
+#: src/app/Graphics/image.py:165
+#, fuzzy, python-format
+msgid "Embedded %(mode)s image %(width)d x %(height)d at (%(x)d, %(y)d)"
+msgstr "Indbygget billede %(width)d × %(height)d ved (%(x)d, %(y)d)"
+
+#: src/app/Graphics/layer.py:242
+msgid "Guides"
+msgstr "Hjælpelinjer"
+
+#: src/app/Graphics/layer.py:338
+#: src/app/UI/canvas.py:1712
+#: src/app/UI/pluginpanels/layout/grid_plugin.py:24
+msgid "Grid"
+msgstr "Gitter"
+
+#: src/app/Graphics/maskgroup.py:74
+#, python-format
+msgid "MaskGroup with %d objects"
+msgstr "Maskegruppe med %d objekter"
+
+#: src/app/Graphics/maskgroup.py:162
+msgid "Select Mask"
+msgstr "Vælg maske"
+
+#: src/app/Graphics/plugobj.py:169
+#, fuzzy, python-format
+msgid "Unknown Plugin Object `%s'"
+msgstr "Ukendt indstiksmodulobjekt \"s\""
+
+#: src/app/Graphics/properties.py:397
+msgid "Fill Pattern"
+msgstr "Fyldningsmønster"
+
+#: src/app/Graphics/properties.py:397
+#: src/app/Graphics/properties.py:401
+msgid "Pattern"
+msgstr "Mønster"
+
+#: src/app/Graphics/properties.py:399
+msgid "Fill Transform Pattern"
+msgstr "Fyldningstransformeringsmønster"
+
+#: src/app/Graphics/properties.py:400
+msgid "Transform pattern"
+msgstr "Transformeringsmønster"
+
+#: src/app/Graphics/properties.py:401
+msgid "Line Pattern"
+msgstr "Linjemønster"
+
+#: src/app/Graphics/properties.py:403
+msgid "Line Width"
+msgstr "Linjebredde"
+
+#: src/app/Graphics/properties.py:403
+msgid "Width"
+msgstr "Bredde"
+
+#: src/app/Graphics/properties.py:405
+msgid "Line Cap"
+msgstr "Linjetag"
+
+#: src/app/Graphics/properties.py:405
+msgid "Cap"
+msgstr "Tag"
+
+#: src/app/Graphics/properties.py:407
+msgid "Line Join"
+msgstr "Linjesammenføjning"
+
+#: src/app/Graphics/properties.py:407
+msgid "Join"
+msgstr "Sammenføj"
+
+#: src/app/Graphics/properties.py:409
+msgid "Line Dashes"
+msgstr "Linjestreger"
+
+#: src/app/Graphics/properties.py:409
+msgid "Dashes"
+msgstr "Streger"
+
+#: src/app/Graphics/properties.py:410
+msgid "Line Arrow 1"
+msgstr "Linje-pil 1"
+
+#: src/app/Graphics/properties.py:410
+msgid "Arrow 1"
+msgstr "Pil 1"
+
+#: src/app/Graphics/properties.py:412
+msgid "Line Arrow 2"
+msgstr "Linje-pil 2"
+
+#: src/app/Graphics/properties.py:412
+msgid "Arrow 2"
+msgstr "Pil 2"
+
+#: src/app/Graphics/properties.py:414
+msgid "Font"
+msgstr "Skrifttype"
+
+#: src/app/Graphics/properties.py:415
+msgid "Font Size"
+msgstr "Skrifttypestørrelse"
+
+#: src/app/Graphics/properties.py:415
+msgid "Size"
+msgstr "Størrelse"
+
+#: src/app/Graphics/properties.py:416
+#, fuzzy
+msgid "Linegap"
+msgstr "Linjetag"
+
+#: src/app/Graphics/properties.py:417
+msgid "Wordgap"
+msgstr ""
+
+#: src/app/Graphics/properties.py:418
+#, fuzzy
+msgid "Chargap"
+msgstr "Tag"
+
+#: src/app/Graphics/properties.py:419
+msgid "Text Alignment"
+msgstr ""
+
+#: src/app/Graphics/properties.py:419
+#: src/app/UI/pluginpanels/effects/align_plugin.py:35
+#, fuzzy
+msgid "Alignment"
+msgstr "Venstrejustér"
+
+#: src/app/Graphics/properties.py:420
+msgid "Text Vertical Alignment"
+msgstr ""
+
+#: src/app/Graphics/properties.py:420
+#, fuzzy
+msgid "VAlignment"
+msgstr "Venstrejustér"
+
+#: src/app/Graphics/psdevice.py:193
+#, python-format
+msgid "Can't embed font '%s': %s"
+msgstr "Kan ikke indlejre skrifttypen \"%s\": %s"
+
+#: src/app/Graphics/psdevice.py:200
+#, python-format
+msgid "Can't find file for font '%s' for embedding"
+msgstr "Kan ikke finde filen for skrifttypen \"%s\" for indlejring"
+
+#: src/app/Graphics/rectangle.py:184
+msgid "Rectangle %(size)[size]"
+msgstr "Rektangel %(size)[size]"
+
+#: src/app/Graphics/rectangle.py:203
+msgid "Create Rectangle"
+msgstr "Opret rektangel"
+
+#: src/app/Graphics/selection.py:477
+#: src/app/Graphics/selection.py:1147
+msgid "No Selection"
+msgstr "Ingen markering"
+
+#: src/app/Graphics/selection.py:494
+#, python-format
+msgid "%s on `%%(layer)s'"
+msgstr "%s på \"%%(layer)s\""
+
+#: src/app/Graphics/selection.py:497
+#, python-format
+msgid "%(object)s on `%(layer)s'"
+msgstr "%(object)s på \"%(layer)s\""
+
+#: src/app/Graphics/selection.py:504
+#, python-format
+msgid "%(number)d objects on `%(layer)s'"
+msgstr "%(number)d objekter på \"%(layer)s\""
+
+#: src/app/Graphics/selection.py:508
+#, python-format
+msgid "%d objects on several layers"
+msgstr "%d objekter på flere lag"
+
+#: src/app/Graphics/selection.py:602
+msgid "Move Objects"
+msgstr "Flyt objekter"
+
+#: src/app/Graphics/selection.py:618
+msgid "Resize Objects"
+msgstr "Ændr størrelse på objekter"
+
+#: src/app/Graphics/selection.py:645
+msgid "Scale %(factorx)[factor], %(factory)[factor]"
+msgstr "Skalér %(factorx)[factor], %(factory)[factor]"
+
+#: src/app/Graphics/selection.py:650
+msgid "Move %(x)[length], %(y)[length]"
+msgstr "Flyt %(x)[length], %(y)[length]"
+
+#: src/app/Graphics/selection.py:849
+msgid "Shear Objects"
+msgstr "Skær i objekter"
+
+#: src/app/Graphics/selection.py:851
+msgid "Rotate Objects"
+msgstr "Rotér objekt"
+
+#: src/app/Graphics/selection.py:856
+msgid "Rotation Center at %(position)[position]"
+msgstr "Rotationscentrum ved %(position)[position]"
+
+#: src/app/Graphics/selection.py:861
+msgid "Rotate by %(angle)[angle]"
+msgstr "Rotér med %(angle)[angle]"
+
+#: src/app/Graphics/selection.py:864
+msgid "Horizontal Shear by %(ratio)[factor]"
+msgstr "Vandret skæring med %(ratio)[factor]"
+
+#: src/app/Graphics/selection.py:867
+msgid "Vertical Shear by %(ratio)[factor]"
+msgstr "Lodret skæring med %(ratio)[factor]"
+
+#: src/app/Graphics/selection.py:870
+msgid "Identity Transform"
+msgstr "Identitetstransformation"
+
+#: src/app/Graphics/selection.py:1039
+#: src/app/UI/context/ellipse_panel.py:44
+#: src/app/UI/context/rectangle_panel.py:66
+msgid "Edit Object"
+msgstr "Redigér objekt"
+
+#: src/app/Graphics/text.py:423
+msgid "Align Left"
+msgstr "Venstrejustér"
+
+#: src/app/Graphics/text.py:425
+msgid "Align Right"
+msgstr "Højrejustér"
+
+#: src/app/Graphics/text.py:427
+msgid "Align H. Center"
+msgstr "Centrér vandret"
+
+#: src/app/Graphics/text.py:429
+msgid "Align Top"
+msgstr "Justér mod toppen"
+
+#: src/app/Graphics/text.py:431
+msgid "Align V. Center"
+msgstr "Centrér lodret"
+
+#: src/app/Graphics/text.py:433
+msgid "Align Baseline"
+msgstr "Justér mod baselinje"
+
+#: src/app/Graphics/text.py:435
+msgid "Align Bottom"
+msgstr "Justér mod bunden"
+
+#: src/app/Graphics/text.py:502
+msgid "Text `%(text)s' at %(position)[position]"
+msgstr "Tekst \"%(text)s\" ved %(position)[position]"
+
+#: src/app/Graphics/text.py:573
+msgid "Create Text"
+msgstr "Opret tekst"
+
+#: src/app/Graphics/text.py:858
+#, python-format
+msgid "Text on Path: `%(text)s'"
+msgstr "Tekst på slynge: \"%(text)s\""
+
+#: src/app/Graphics/text.py:1019
+#, python-format
+msgid "Path Text: `%(text)s'"
+msgstr "Slyngetekst: \"%(text)s\""
+
+#: src/app/Graphics/text.py:1029
+msgid "Select Text"
+msgstr "Markere tekst"
+
+#: src/app/Graphics/text.py:1033
+msgid "Select Path"
+msgstr "Markér slynge"
+
+#: src/app/Graphics/text.py:1040
+msgid "Rotate Letters"
+msgstr "Rotér bogstaver"
+
+#: src/app/Graphics/text.py:1042
+msgid "Skew Letters"
+msgstr "Hældning på bogstaver"
+
+#: src/app/UI/canvas.py:192
+msgid "Select"
+msgstr "Markér"
+
+#: src/app/UI/canvas.py:198
+#: src/app/UI/mainwindow.py:905
+msgid "Edit"
+msgstr "Redigér"
+
+#: src/app/UI/canvas.py:204
+msgid "Create"
+msgstr "Opret"
+
+#: src/app/UI/canvas.py:209
+#: src/app/UI/canvas.py:1318
+msgid "Zoom Area"
+msgstr "Zoom område"
+
+#: src/app/UI/canvas.py:213
+msgid "Pick Object"
+msgstr "Vælg objekt"
+
+#: src/app/UI/canvas.py:218
+msgid "Place Object"
+msgstr "Placér objekt"
+
+#: src/app/UI/canvas.py:826
+msgid "Draw Rectangle"
+msgstr "Tegn rektangel"
+
+#: src/app/UI/canvas.py:830
+msgid "Draw Ellipse"
+msgstr "Tegn ellipse"
+
+#: src/app/UI/canvas.py:834
+msgid "Draw Curve"
+msgstr "Tegn kurve"
+
+#: src/app/UI/canvas.py:838
+msgid "Draw Poly-Line"
+msgstr "Tegn polylinje"
+
+#: src/app/UI/canvas.py:842
+msgid "Draw Text"
+msgstr "Tegn tekst"
+
+#: src/app/UI/canvas.py:1006
+msgid "Selection Mode"
+msgstr "Markeringstilstand"
+
+#: src/app/UI/canvas.py:1090
+msgid "Edit Mode"
+msgstr "Redigeringstilstand"
+
+#: src/app/UI/canvas.py:1386
+msgid "Toggle Mode"
+msgstr "Skift mellem tilstande"
+
+#: src/app/UI/canvas.py:1435
+msgid ""
+" --.-- mm \n"
+" --.-- mm "
+msgstr ""
+
+#: src/app/UI/canvas.py:1577
+msgid "Use Xlib Renderer"
+msgstr ""
+
+#: src/app/UI/canvas.py:1592
+msgid "Use Cairo Renderer"
+msgstr ""
+
+#: src/app/UI/canvas.py:1608
+msgid "Alpha Channel"
+msgstr ""
+
+#: src/app/UI/canvas.py:1623
+msgid "Color Managment"
+msgstr ""
+
+#: src/app/UI/canvas.py:1640
+msgid "Snap to Grid"
+msgstr "Fæst ved gitter"
+
+#: src/app/UI/canvas.py:1654
+msgid "Snap to Objects"
+msgstr "Fæst ved objekter"
+
+#: src/app/UI/canvas.py:1669
+msgid "Snap to Guides"
+msgstr "Fæst ved hjælpelinjer"
+
+#: src/app/UI/canvas.py:1682
+msgid "Snap Bounding Rect"
+msgstr "Fæst ved rammerektangel"
+
+# Øh?
+#: src/app/UI/canvas.py:1695
+msgid "Snap Move Relative"
+msgstr "Flyt trinvis relativt"
+
+#: src/app/UI/canvas.py:1714
+msgid "Objects"
+msgstr "Objekter"
+
+#: src/app/UI/canvas.py:1716
+msgid "Guide"
+msgstr "Hjælpelinje"
+
+#: src/app/UI/canvas.py:1718
+msgid "Snap: "
+msgstr "Fæst: "
+
+#: src/app/UI/canvas.py:1719
+msgid "No Snap"
+msgstr "Intet fæstende"
+
+#: src/app/UI/canvas.py:1750
+msgid "Crosshairs"
+msgstr "Krydshår"
+
+#: src/app/UI/canvas.py:1905
+msgid "Refresh Window"
+msgstr ""
+
+#: src/app/UI/canvas.py:1935
+msgid "Zoom In"
+msgstr "Zoom ind"
+
+#: src/app/UI/canvas.py:1937
+msgid "Zoom Out"
+msgstr "Zoom ud"
+
+#: src/app/UI/canvas.py:1956
+msgid "Fit to Window"
+msgstr "Tilpas til vinduet"
+
+#: src/app/UI/canvas.py:1957
+msgid "Fit Selected to Window"
+msgstr "Tilpas markeret til vinduet"
+
+#: src/app/UI/canvas.py:1968
+msgid "Fit Page to Window"
+msgstr "Tilpas siden til vinduet"
+
+#: src/app/UI/canvas.py:1981
+msgid "Restore Previous View"
+msgstr "Genskab foregående visning"
+
+#: src/app/UI/canvas.py:1990
+#, fuzzy
+msgid "Contour View"
+msgstr "Fortsæt"
+
+#: src/app/UI/canvas.py:1994
+#, fuzzy
+msgid "Draw Page Border"
+msgstr "Tegn sidekontur"
+
+#: src/app/UI/canvas.py:2034
+msgid "Set Fill Color..."
+msgstr "Sæt fyldningsfarve..."
+
+#: src/app/UI/canvas.py:2050
+msgid "Set Fill Color"
+msgstr "Sæt fyldningsfarve"
+
+#: src/app/UI/canvas.py:2067
+msgid "Set Line Color"
+msgstr "Sæt linjefarve"
+
+#: src/app/UI/colordlg.py:319
+#, fuzzy
+msgid "Select RGB Color"
+msgstr "Vælg farve"
+
+#: src/app/UI/colordlg.py:338
+#: src/app/UI/gradientedit.py:300
+#: src/app/UI/styledlg.py:195
+#: src/app/UI/styledlg.py:269
+#: src/app/UI/tkext.py:1093
+#: src/app/managers/docmanager.py:304
+#: src/app/scripts/create_spiral.py:53
+#: src/app/scripts/create_star.py:119
+#: src/app/scripts/create_star_outline.py:56
+#: src/app/scripts/export_raster.py:78
+#: src/app/scripts/simple_separation.py:173
+#: src/app/UI/cc/ccenterdialog.py:71
+#: src/app/UI/dialogs/deletepagedlg.py:52
+#: src/app/UI/dialogs/gotopagedlg.py:52
+#: src/app/UI/dialogs/insertpagedlg.py:77
+#: src/app/UI/dialogs/msgdialog.py:25
+msgid "Cancel"
+msgstr "Afbryd"
+
+#: src/app/UI/colordlg.py:342
+#: src/app/UI/gradientedit.py:298
+#: src/app/UI/sketchdlg.py:376
+#: src/app/UI/styledlg.py:193
+#: src/app/UI/styledlg.py:272
+#: src/app/UI/tkext.py:1088
+#: src/app/events/warn.py:82
+#: src/app/scripts/create_spiral.py:51
+#: src/app/scripts/create_star.py:115
+#: src/app/scripts/create_star_outline.py:54
+#: src/app/scripts/export_raster.py:76
+#: src/app/scripts/simple_separation.py:171
+#: src/app/UI/cc/ccenterdialog.py:77
+#: src/app/UI/dialogs/deletepagedlg.py:57
+#: src/app/UI/dialogs/gotopagedlg.py:57
+#: src/app/UI/dialogs/insertpagedlg.py:82
+#: src/app/UI/dialogs/msgdialog.py:20
+#: src/app/UI/dialogs/msgdialog.py:35
+msgid "OK"
+msgstr "OK"
+
+#: src/app/UI/dlg_blend.py:29
+msgid "BLEND"
+msgstr ""
+
+#: src/app/UI/dlg_blend.py:44
+#: src/app/UI/sketchdlg.py:196
+#: src/app/UI/sketchdlg.py:246
+#: src/app/UI/cc/ccenterdialog.py:74
+#: src/app/UI/pluginpanels/ppanel.py:120
+#: src/app/UI/pluginpanels/effects/align_plugin.py:110
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:116
+#: src/app/UI/pluginpanels/extentions/csconverter_plugin.py:49
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:37
+#: src/app/UI/pluginpanels/layout/page_plugin.py:126
+#: src/app/UI/pluginpanels/properties/fill_plugin.py:59
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:55
+#: src/app/UI/pluginpanels/properties/outlineprop.py:55
+#: src/app/UI/pluginpanels/shaping/divide.py:39
+#: src/app/UI/pluginpanels/shaping/intersect.py:39
+#: src/app/UI/pluginpanels/shaping/outline.py:41
+#: src/app/UI/pluginpanels/shaping/trim.py:39
+#: src/app/UI/pluginpanels/shaping/union.py:39
+#: src/app/UI/pluginpanels/transform/move_plugin.py:123
+#: src/app/UI/pluginpanels/transform/resize_plugin.py:132
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:153
+#: src/app/UI/pluginpanels/transform/scale_plugin.py:134
+#: src/app/UI/pluginpanels/transform/skew_plugin.py:106
+msgid "Apply"
+msgstr "Udfør"
+
+#: src/app/UI/dlg_blend.py:53
+#, fuzzy
+msgid "  Steps: "
+msgstr "Trin"
+
+#: src/app/UI/dlg_blend.py:66
+msgid "Select Start"
+msgstr "Vælg start"
+
+#: src/app/UI/dlg_blend.py:73
+msgid "Select End"
+msgstr "Vælg slut"
+
+#: src/app/UI/dlg_blend.py:116
+#, python-format
+msgid "Set %d Blend Steps"
+msgstr "Sæt %d farvetoningstrin"
+
+#: src/app/UI/filldlg.py:273
+msgid "Color"
+msgstr "Farve"
+
+#: src/app/UI/filldlg.py:328
+msgid "Border"
+msgstr "Kant"
+
+#: src/app/UI/filldlg.py:338
+#: src/app/UI/gradientedit.py:285
+msgid "Edit Gradient"
+msgstr "Redigér farveskala"
+
+#: src/app/UI/filldlg.py:491
+msgid "Load Image..."
+msgstr "Indlæs billede..."
+
+#: src/app/UI/filldlg.py:494
+msgid "Pick Image..."
+msgstr "Vælg billede..."
+
+#: src/app/UI/filldlg.py:519
+#: src/app/UI/mainwindow.py:1490
+msgid "Load Image"
+msgstr "Indlæs billede"
+
+#: src/app/UI/filldlg.py:520
+#: src/app/UI/mainwindow.py:1491
+#, python-format
+msgid ""
+"Cannot load %(filename)s:\n"
+"%(message)s"
+msgstr ""
+"Kan ikke indlæse %(filename)s:\n"
+"%(message)s"
+
+#: src/app/UI/filldlg.py:549
+msgid "Fill Style"
+msgstr "Udfyldningsstil"
+
+#: src/app/UI/filldlg.py:572
+msgid "Transform Pattern"
+msgstr "Transformér mønster"
+
+#: src/app/UI/filldlg.py:698
+msgid "Set Fill"
+msgstr "Sæt fyldning"
+
+#: src/app/UI/gradientedit.py:180
+msgid "Set Handle Color"
+msgstr "Sæt håndtagsfarve"
+
+#: src/app/UI/gradientedit.py:182
+msgid "Delete Handle"
+msgstr "Fjern håndtag"
+
+#: src/app/UI/gradientedit.py:184
+msgid "Insert Handle"
+msgstr "Indsætte håndtag"
+
+#: src/app/UI/gradientedit.py:296
+msgid "Reverse"
+msgstr "Vend om"
+
+#: src/app/UI/mainwindow.py:136
+#, python-format
+msgid "Error running script `%s'"
+msgstr "Fejl ved kørsel af skriptet \"%s\""
+
+#: src/app/UI/mainwindow.py:637
+#, fuzzy
+msgid "Fill: "
+msgstr "Udfyldningsstil"
+
+#: src/app/UI/mainwindow.py:640
+#, fuzzy
+msgid "Fill: None"
+msgstr "Udfyldningsstil"
+
+#: src/app/UI/mainwindow.py:645
+#, fuzzy
+msgid "Outline: "
+msgstr "Kontur"
+
+#: src/app/UI/mainwindow.py:648
+#, fuzzy
+msgid "Outline: None"
+msgstr "Kontur"
+
+#: src/app/UI/mainwindow.py:759
+msgid "New"
+msgstr "Nyt"
+
+#: src/app/UI/mainwindow.py:760
+msgid "New Drawing Window"
+msgstr ""
+
+#: src/app/UI/mainwindow.py:761
+msgid "Open..."
+msgstr "Åbn..."
+
+# src/menus.c:280
+#: src/app/UI/mainwindow.py:766
+#: src/app/UI/tkext.py:1091
+#: src/app/UI/dialogs/msgdialog.py:23
+msgid "Save"
+msgstr "Gem"
+
+#: src/app/UI/mainwindow.py:767
+msgid "Save As..."
+msgstr "Gem som..."
+
+# src/menus.c:280
+#: src/app/UI/mainwindow.py:768
+#, fuzzy
+msgid "Save All"
+msgstr "Gem"
+
+# ../Script/export_raster.py:220 :233 :239
+#: src/app/UI/mainwindow.py:769
+#, fuzzy
+msgid "Export As..."
+msgstr "Eksportér raster"
+
+#: src/app/UI/mainwindow.py:770
+#: src/app/UI/sketchdlg.py:249
+#: src/app/UI/dialogs/aboutdlg.py:58
+msgid "Close"
+msgstr "Luk"
+
+#: src/app/UI/mainwindow.py:771
+#, fuzzy
+msgid "Close All"
+msgstr "Luk"
+
+#: src/app/UI/mainwindow.py:772
+#: src/app/UI/mainwindow.py:833
+msgid "Import vector..."
+msgstr ""
+
+#: src/app/UI/mainwindow.py:774
+msgid "Preferences..."
+msgstr ""
+
+# src/menus.c:315 src/menus.c:316
+#: src/app/UI/mainwindow.py:775
+msgid "Exit"
+msgstr "Afslut"
+
+#: src/app/UI/mainwindow.py:778
+msgid "Report bug..."
+msgstr ""
+
+#: src/app/UI/mainwindow.py:779
+msgid "Project web site..."
+msgstr ""
+
+#: src/app/UI/mainwindow.py:780
+msgid "Project forum..."
+msgstr ""
+
+#: src/app/UI/mainwindow.py:781
+#, fuzzy
+msgid "About sK1..."
+msgstr "Om..."
+
+#: src/app/UI/mainwindow.py:782
+msgid "Plugins strip"
+msgstr ""
+
+#: src/app/UI/mainwindow.py:785
+#, fuzzy
+msgid "Insert Page..."
+msgstr "Invertér billede"
+
+#: src/app/UI/mainwindow.py:786
+#, fuzzy
+msgid "Delete Page..."
+msgstr "Fjern lag"
+
+#: src/app/UI/mainwindow.py:787
+msgid "Next Page"
+msgstr ""
+
+#: src/app/UI/mainwindow.py:788
+msgid "Previous Page"
+msgstr ""
+
+#: src/app/UI/mainwindow.py:789
+#, fuzzy
+msgid "Go to Page..."
+msgstr "Indlæs billede..."
+
+#: src/app/UI/mainwindow.py:791
+msgid "Add Horizontal Guide Line"
+msgstr "Tilføj vandret hjælpelinje"
+
+#: src/app/UI/mainwindow.py:792
+msgid "Add Vertical Guide Line"
+msgstr "Tilføj lodret hjælpelinje"
+
+#: src/app/UI/mainwindow.py:794
+#, fuzzy
+msgid "Zoom 1:1"
+msgstr "Zoom ind"
+
+#: src/app/UI/mainwindow.py:795
+#: src/app/UI/ttk_ext.py:35
+msgid "Copy"
+msgstr "Kopiér"
+
+#: src/app/UI/mainwindow.py:804
+#: src/app/UI/mainwindow.py:1537
+#: src/app/UI/mainwindow.py:1547
+#: src/app/UI/ttk_ext.py:37
+msgid "Paste"
+msgstr "Indsæt"
+
+#: src/app/UI/mainwindow.py:807
+#, fuzzy
+msgid "Export Bitmap..."
+msgstr "Portabel bitmap"
+
+#: src/app/UI/mainwindow.py:811
+#, fuzzy
+msgid "Align to ..."
+msgstr "Justér..."
+
+#: src/app/UI/mainwindow.py:812
+#, fuzzy
+msgid "Grid Setup..."
+msgstr "Gitter..."
+
+#: src/app/UI/mainwindow.py:813
+#, fuzzy
+msgid "Outline..."
+msgstr "Kontur"
+
+#: src/app/UI/mainwindow.py:814
+msgid "Fill..."
+msgstr "Fyld..."
+
+#: src/app/UI/mainwindow.py:816
+msgid "Styles..."
+msgstr "Stile..."
+
+#: src/app/UI/mainwindow.py:817
+msgid "Blend..."
+msgstr "Farvetone..."
+
+#: src/app/UI/mainwindow.py:821
+#, fuzzy
+msgid "Guides Setup..."
+msgstr "Hjælpelinjer..."
+
+#: src/app/UI/mainwindow.py:822
+msgid "Print..."
+msgstr "Udskriv..."
+
+#: src/app/UI/mainwindow.py:823
+#, fuzzy
+msgid "Print to PDF..."
+msgstr "Udskriv..."
+
+#: src/app/UI/mainwindow.py:825
+#, fuzzy
+msgid "Move..."
+msgstr "..."
+
+#: src/app/UI/mainwindow.py:826
+#, fuzzy
+msgid "Rotate..."
+msgstr "Rotér mod uret."
+
+#: src/app/UI/mainwindow.py:827
+#, fuzzy
+msgid "Resize..."
+msgstr "Linje..."
+
+#: src/app/UI/mainwindow.py:832
+msgid "Load Palette..."
+msgstr "Indlæs palette..."
+
+#: src/app/UI/mainwindow.py:834
+msgid "Import bitmap..."
+msgstr ""
+
+#: src/app/UI/mainwindow.py:836
+msgid "Name Style..."
+msgstr "Navnestil..."
+
+#: src/app/UI/mainwindow.py:839
+#: src/app/UI/ttk_ext.py:40
+msgid "Select All"
+msgstr "Markér alt"
+
+#: src/app/UI/mainwindow.py:840
+msgid "Select Next"
+msgstr "Markér næste"
+
+#: src/app/UI/mainwindow.py:841
+msgid "Select Previous"
+msgstr "Markér foregående"
+
+#: src/app/UI/mainwindow.py:842
+msgid "Select First Child"
+msgstr "Markér første barn"
+
+#: src/app/UI/mainwindow.py:843
+msgid "Select Parent"
+msgstr "Markér forælder"
+
+#: src/app/UI/mainwindow.py:845
+#, fuzzy
+msgid "Move Up"
+msgstr "Flyt en opad"
+
+#: src/app/UI/mainwindow.py:846
+#, fuzzy
+msgid "Move Down"
+msgstr "Flyt en nedad"
+
+#: src/app/UI/mainwindow.py:847
+#, fuzzy
+msgid "Move Right"
+msgstr "Højde"
+
+#: src/app/UI/mainwindow.py:848
+#, fuzzy
+msgid "Move Left"
+msgstr "Flyt objekter"
+
+#: src/app/UI/mainwindow.py:852
+msgid "Move to Top"
+msgstr "Flyt øverst"
+
+#: src/app/UI/mainwindow.py:853
+msgid "Move to Bottom"
+msgstr "Flyt nederst"
+
+#: src/app/UI/mainwindow.py:855
+msgid "Move One Up"
+msgstr "Flyt en opad"
+
+#: src/app/UI/mainwindow.py:856
+msgid "Move One Down"
+msgstr "Flyt en nedad"
+
+#: src/app/UI/mainwindow.py:860
+#, fuzzy
+msgid "Group selected objects"
+msgstr "Gruppe med %d objekter"
+
+#: src/app/UI/mainwindow.py:861
+#, fuzzy
+msgid "Ungroup selection"
+msgstr "Ingen markering"
+
+#: src/app/UI/mainwindow.py:878
+#, fuzzy
+msgid "Rotate Left 90"
+msgstr "Rotér bogstaver"
+
+#: src/app/UI/mainwindow.py:879
+#, fuzzy
+msgid "Rotate 180"
+msgstr "Rotér mod uret."
+
+#: src/app/UI/mainwindow.py:880
+msgid "Rotate Right 90"
+msgstr ""
+
+# src/menus.c:302
+#: src/app/UI/mainwindow.py:883
+#: src/app/events/undo.py:200
+msgid "Undo"
+msgstr "Fortryd"
+
+# src/menus.c:306
+#: src/app/UI/mainwindow.py:884
+#: src/app/events/undo.py:209
+msgid "Redo"
+msgstr "Lav igen"
+
+#: src/app/UI/mainwindow.py:885
+msgid "Discard Undo History"
+msgstr "Forkast fortrydelseshistorik"
+
+#: src/app/UI/mainwindow.py:887
+#: src/app/UI/mainwindow.py:1513
+msgid "No Fill"
+msgstr "Ingen fyldning"
+
+#: src/app/UI/mainwindow.py:888
+#: src/app/UI/mainwindow.py:1516
+msgid "No Line"
+msgstr "Ingen linje"
+
+#: src/app/UI/mainwindow.py:893
+#: src/app/UI/context/image_panel.py:35
+#, fuzzy
+msgid "Convert to CMYK"
+msgstr "Konvertér til kurver"
+
+#: src/app/UI/mainwindow.py:894
+#: src/app/UI/context/image_panel.py:39
+#, fuzzy
+msgid "Convert to RGB"
+msgstr "Konvertér til kurver"
+
+#: src/app/UI/mainwindow.py:895
+#: src/app/UI/context/image_panel.py:43
+#, fuzzy
+msgid "Convert to Grayscale"
+msgstr "Konvertér til kurver"
+
+#: src/app/UI/mainwindow.py:896
+#: src/app/UI/context/image_panel.py:47
+#, fuzzy
+msgid "Convert to B&W"
+msgstr "Konvertér til kurver"
+
+#: src/app/UI/mainwindow.py:899
+msgid "Embed Image"
+msgstr "Indbyg billede"
+
+#: src/app/UI/mainwindow.py:904
+msgid "File"
+msgstr "Arkiv"
+
+#: src/app/UI/mainwindow.py:906
+msgid "View"
+msgstr "Vis"
+
+#: src/app/UI/mainwindow.py:907
+#: src/app/UI/pluginpanels/pbrowser.py:45
+msgid "Layout"
+msgstr "Layout"
+
+#: src/app/UI/mainwindow.py:908
+#: src/app/scripts/spread.py:45
+#: src/app/scripts/spread.py:67
+#: src/app/scripts/spread.py:90
+#: src/app/scripts/spread.py:115
+#: src/app/scripts/spread.py:138
+#: src/app/scripts/spread.py:161
+#: src/app/scripts/spread.py:184
+#: src/app/scripts/spread.py:210
+msgid "Arrange"
+msgstr "Arrangér"
+
+#: src/app/UI/mainwindow.py:909
+#: src/app/UI/pluginpanels/pbrowser.py:48
+msgid "Effects"
+msgstr "Effekter"
+
+#: src/app/UI/mainwindow.py:910
+msgid "Bitmaps"
+msgstr ""
+
+#: src/app/UI/mainwindow.py:912
+msgid "Style"
+msgstr "Stil"
+
+#: src/app/UI/mainwindow.py:915
+#: src/app/UI/cc/ccenterdialog.py:80
+msgid "Help"
+msgstr ""
+
+#: src/app/UI/mainwindow.py:918
+msgid "Special"
+msgstr "Speciel"
+
+#: src/app/UI/mainwindow.py:1007
+msgid "Zoom"
+msgstr "Zoom"
+
+#: src/app/UI/mainwindow.py:1226
+#: src/app/UI/mainwindow.py:1234
+msgid "Load Palette"
+msgstr "Indlæs palette"
+
+#: src/app/UI/mainwindow.py:1235
+#, fuzzy, python-format
+msgid ""
+"\n"
+"Cannot load palette %(filename)s!\n"
+msgstr "Kan ikke indlæse paletten %(filename)s"
+
+#: src/app/UI/mainwindow.py:1351
+msgid "modified"
+msgstr "ændret"
+
+#: src/app/UI/mainwindow.py:1352
+msgid "unmodified"
+msgstr "uændret"
+
+#: src/app/UI/mainwindow.py:1458
+msgid "to load image - sK1"
+msgstr ""
+
+#: src/app/UI/palette.py:131
+#, fuzzy
+msgid "Sketch Palette"
+msgstr "Sketchpalette"
+
+#: src/app/UI/palette.py:132
+#: src/app/managers/dialogmanager.py:31
+#: src/app/managers/dialogmanager.py:54
+#: src/app/managers/dialogmanager.py:67
+#: src/app/managers/dialogmanager.py:84
+#: src/app/managers/dialogmanager.py:87
+#: src/app/managers/dialogmanager.py:90
+msgid "All Files"
+msgstr "Alle filer"
+
+#: src/app/UI/plugindlg.py:214
+#, python-format
+msgid "Set %s"
+msgstr "Sæt %s"
+
+#: src/app/UI/plugindlg.py:230
+msgid "Set Parameters"
+msgstr "Sæt parametre"
+
+#: src/app/UI/sketchdlg.py:238
+#: src/app/UI/pluginpanels/properties/fill_plugin.py:79
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:189
+#: src/app/UI/pluginpanels/properties/outlineprop.py:189
+msgid "Auto Update"
+msgstr "Opdatér automatisk"
+
+#: src/app/UI/sketchdlg.py:243
+msgid "Update From..."
+msgstr "Opdatér fra..."
+
+#: src/app/UI/styledlg.py:35
+msgid "Styles"
+msgstr "Stile"
+
+#: src/app/UI/styledlg.py:51
+#, fuzzy
+msgid "Apply style"
+msgstr "Udfør"
+
+#: src/app/UI/styledlg.py:58
+#, fuzzy
+msgid "Delete style"
+msgstr "Fjern lag"
+
+#: src/app/UI/styledlg.py:136
+#: src/app/UI/styledlg.py:210
+msgid "Create Style"
+msgstr "Opret stil"
+
+#: src/app/UI/styledlg.py:205
+#, fuzzy
+msgid "Create Style Info"
+msgstr "Opret stil"
+
+#: src/app/UI/styledlg.py:206
+msgid "Please enter a style name."
+msgstr "Angiv et stilnavn."
+
+#: src/app/UI/styledlg.py:211
+#, python-format
+msgid ""
+"The name `%(name)s' is already used.\n"
+"Please choose another one."
+msgstr ""
+"Navnet \"%(name)s\" bruges allerede.\n"
+"Vælg et andet."
+
+#: src/app/UI/styledlg.py:234
+msgid "Set Default Properties"
+msgstr "Sæt standardegenskaber"
+
+#: src/app/UI/styledlg.py:246
+#, fuzzy
+msgid ""
+"Please select the object categories whose\n"
+" default properties you want to change"
+msgstr "Vælg de objektkategorier hvis standardegenskaber du vil ændre"
+
+#: src/app/UI/styledlg.py:254
+msgid "Graphics Objects"
+msgstr "Grafikobjekter"
+
+#: src/app/UI/styledlg.py:260
+msgid "Text Objects"
+msgstr "Tekstobjekter"
+
+#: src/app/UI/tkext.py:1089
+#: src/app/UI/dialogs/msgdialog.py:21
+msgid "Yes"
+msgstr "Ja"
+
+#: src/app/UI/tkext.py:1090
+#: src/app/UI/dialogs/msgdialog.py:22
+msgid "No"
+msgstr "Nej"
+
+#: src/app/UI/tkext.py:1092
+#: src/app/UI/dialogs/msgdialog.py:24
+#, fuzzy
+msgid "Don't Save"
+msgstr "Skrifttypestørrelse"
+
+#: src/app/UI/ttk_ext.py:38
+#, fuzzy
+msgid "Clear All"
+msgstr "Markér alt"
+
+#: src/app/events/undo.py:199
+#, python-format
+msgid "Undo %s"
+msgstr "Fortryd %s"
+
+#: src/app/events/undo.py:208
+#, python-format
+msgid "Redo %s"
+msgstr "Lav %s igen"
+
+#: src/app/events/warn.py:62
+#: src/app/events/warn.py:81
+#: src/app/UI/pluginpanels/shaping/base.py:23
+msgid "Warning"
+msgstr "Advarsel"
+
+#: src/app/events/warn.py:80
+msgid "Print Traceback"
+msgstr "Udskriv sporing"
+
+#: src/app/events/warn.py:88
+msgid "Traceback"
+msgstr "Sporing"
+
+#: src/app/io/load.py:290
+#, python-format
+msgid "%(message)s (%(count)d times)"
+msgstr "%(message)s (%(count)d gange)"
+
+#: src/app/io/load.py:354
+msgid "Parsing error: "
+msgstr ""
+
+#: src/app/io/load.py:359
+msgid "unrecognised file type"
+msgstr "ukendt filtype"
+
+#: src/app/io/load.py:370
+#, python-format
+msgid ""
+"Cannot open %(filename)s:\n"
+"%(message)s"
+msgstr ""
+"Kan ikke åbne %(filename)s:\n"
+"%(message)s"
+
+#: src/app/managers/dialogmanager.py:30
+#: src/app/managers/dialogmanager.py:56
+#: src/app/managers/dialogmanager.py:58
+msgid "sK1 vector graphics files - *.sK1"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:33
+msgid "All supported files - *.sk1 *.sk *.ai *.eps *.cdr *.svg *.wmf etc. "
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:38
+msgid "sK1 vector graphics files - *.sk1"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:39
+msgid "Sketch\\Skencil files - *.sk"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:40
+msgid "Adobe Illustrator files (up to ver. 9.0) - *.ai"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:41
+#: src/app/managers/dialogmanager.py:74
+#, fuzzy
+msgid "Encapsulated PostScript files - *.eps"
+msgstr "Encapsulated PostScript"
+
+#: src/app/managers/dialogmanager.py:42
+msgid "PostScript files - *.ps"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:43
+msgid "CorelDRAW Graphics files (7-X4 ver.) - *.cdr"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:44
+msgid "CorelDRAW Templates files (7-X4 ver.) - *.cdt"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:45
+msgid "CorelDRAW Presentation Exchange files - *.cmx"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:46
+msgid "CorelDRAW Compressed Exchange files (CDRX format) - *.ccx"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:47
+#: src/app/managers/dialogmanager.py:63
+msgid "Computer Graphics Metafile files - *.cgm"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:48
+msgid "Acorn Draw files - *.aff"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:49
+#: src/app/managers/dialogmanager.py:64
+msgid "Scalable Vector Graphics files - *.svg"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:50
+#: src/app/managers/dialogmanager.py:65
+msgid "Windows Metafile files - *.wmf"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:51
+#: src/app/managers/dialogmanager.py:66
+msgid "HPGL cutting plotter files - *.plt"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:52
+msgid "AutoCAD DXF files - *.dxf"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:53
+msgid "XFig files - *.fig"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:59
+msgid "Sketch and Skencil files - *.sk"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:60
+msgid "Adobe Illustrator files (ver. 5.0) - *.ai"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:61
+#: src/app/managers/dialogmanager.py:89
+msgid "Portable Document Format (PDF 1.5) - *.pdf"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:62
+msgid "PostScript - *.ps"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:69
+msgid "All supported files - *.png *.jpg *.tif *.gif *.psd *.bmp *.pcx etc."
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:73
+#, fuzzy
+msgid "Portable Network Graphics files - *.png"
+msgstr "Portable Network Graphics (PNG)"
+
+#: src/app/managers/dialogmanager.py:75
+msgid "JPEG files - *.jpg *jpeg"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:76
+msgid "TIFF files - *.tif *.tiff"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:77
+msgid "CompuServ Graphics files - *.gif"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:78
+msgid "Adobe Photoshop files (up to v.3.0) - *.psd"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:79
+msgid "Windows Bitmap files - *.bmp"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:80
+msgid "Paintbrush files - *.pcx"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:81
+#, fuzzy
+msgid "Portable Bitmap files - *.pbm"
+msgstr "Portabel bitmap"
+
+#: src/app/managers/dialogmanager.py:82
+#, fuzzy
+msgid "Portable Graymap files - *.pgm"
+msgstr "Portabel gråmap"
+
+#: src/app/managers/dialogmanager.py:83
+#, fuzzy
+msgid "Portable Pixmap files - *.ppm"
+msgstr "Portabel pixmap"
+
+#: src/app/managers/dialogmanager.py:86
+msgid "sK1 color swatch palette"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:213
+msgid "Browser not found"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:216
+msgid "and all the browsers are absent in the system!\n"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:217
+msgid "Please consider installing browser in your system."
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:214
+msgid "sK1 has checked presence of following browsers:\n"
+msgstr ""
+
+# data/ui/nautilus-gtranslator-view-ui.xml.h:1 src/dialogs.c:732
+# src/menus.c:276
+#: src/app/managers/dialogmanager.py:227
+#, fuzzy
+msgid "Open file"
+msgstr "Åbn"
+
+#: src/app/managers/dialogmanager.py:234
+msgid "Import drawing"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:241
+#, fuzzy
+msgid "Import bitmap"
+msgstr "Portabel bitmap"
+
+#: src/app/managers/dialogmanager.py:251
+#: src/app/managers/dialogmanager.py:260
+#: src/app/managers/dialogmanager.py:265
+#, fuzzy
+msgid "Save file As..."
+msgstr "Gem som..."
+
+#: src/app/managers/dialogmanager.py:256
+#, fuzzy
+msgid "Save file"
+msgstr "Gem i fil"
+
+#: src/app/managers/dialogmanager.py:273
+msgid "Export drawing"
+msgstr ""
+
+#: src/app/managers/dialogmanager.py:280
+msgid "Export drawing as a bitmap"
+msgstr ""
+
+# data/ui/nautilus-gtranslator-view-ui.xml.h:1 src/dialogs.c:732
+# src/menus.c:276
+#: src/app/managers/docmanager.py:79
+#: src/app/managers/docmanager.py:84
+msgid "Open"
+msgstr "Åbn"
+
+#: src/app/managers/docmanager.py:79
+#, fuzzy
+msgid ""
+"\n"
+"An error occurred:\n"
+"\n"
+msgstr "En fejl skete:\n"
+
+# ../Sketch/UI/mainwindow.py:209 :409
+#: src/app/managers/docmanager.py:84
+#, fuzzy
+msgid ""
+"\n"
+"Warnings from the import filter:\n"
+"\n"
+msgstr "Advarsler fra importfiltret:\n"
+
+#: src/app/managers/docmanager.py:88
+#: src/app/managers/docmanager.py:92
+msgid "Document parsing"
+msgstr ""
+
+#: src/app/managers/docmanager.py:89
+#: src/app/managers/docmanager.py:144
+msgid "Start document processing"
+msgstr ""
+
+#: src/app/managers/docmanager.py:93
+msgid "Document has been loaded"
+msgstr ""
+
+#: src/app/managers/docmanager.py:143
+msgid "Document saving/exporting"
+msgstr ""
+
+#: src/app/managers/docmanager.py:146
+msgid "Finish document processing"
+msgstr ""
+
+#: src/app/managers/docmanager.py:161
+#, fuzzy
+msgid "Printing"
+msgstr "Udskriv"
+
+#: src/app/managers/docmanager.py:162
+#, fuzzy
+msgid ""
+"The document doesn't have \n"
+" any printable layers!\n"
+msgstr "Dokumentet har ikke nogen udskrivbare lag."
+
+#: src/app/managers/docmanager.py:168
+msgid "Print into PDF file"
+msgstr ""
+
+#: src/app/managers/docmanager.py:225
+#: src/app/managers/docmanager.py:230
+#: src/app/managers/docmanager.py:238
+msgid "Import vector"
+msgstr ""
+
+#: src/app/managers/docmanager.py:225
+#, fuzzy
+msgid "An error occurred: "
+msgstr "En fejl skete:\n"
+
+# ../Sketch/UI/mainwindow.py:209 :409
+#: src/app/managers/docmanager.py:230
+#, fuzzy
+msgid ""
+"Warnings from the import filter:\n"
+"\n"
+msgstr "Advarsler fra importfiltret:\n"
+
+#: src/app/managers/docmanager.py:238
+msgid "Importing result: it seems the document is empty!"
+msgstr ""
+
+#: src/app/managers/docmanager.py:242
+#: src/app/managers/docmanager.py:246
+msgid "File importing"
+msgstr ""
+
+#: src/app/managers/docmanager.py:243
+msgid "Start file parsing"
+msgstr ""
+
+#: src/app/managers/docmanager.py:247
+msgid "File has been imported"
+msgstr ""
+
+#: src/app/managers/docmanager.py:299
+#, fuzzy, python-format
+msgid ""
+"\n"
+"Cannot create backup file %(filename)s:\n"
+"%(message)s\n"
+"\n"
+"Choose `continue' to try saving anyway,\n"
+"or `cancel' to cancel saving."
+msgstr ""
+"Kan ikke oprette sikkerhedskopi %(filename)s:\n"
+"%(message)s\n"
+"Vælg \"Fortsæt\" for at gemme alligevel,\n"
+"eller \"Afbryd\" for at afbryde."
+
+#: src/app/managers/docmanager.py:305
+#: src/app/managers/docmanager.py:330
+msgid "Save To File"
+msgstr "Gem i fil"
+
+#: src/app/managers/docmanager.py:305
+msgid "Continue"
+msgstr "Fortsæt"
+
+#: src/app/managers/docmanager.py:331
+#, fuzzy, python-format
+msgid ""
+"\n"
+"Cannot save %(filename)s:\n"
+"\n"
+"%(message)s"
+msgstr ""
+"Kan ikke gemme %(filename)s:\n"
+"%(message)s"
+
+#: src/app/managers/docmanager.py:357
+#, fuzzy
+msgid "sK1 - Save Document..."
+msgstr "Gem dokument"
+
+#: src/app/managers/docmanager.py:359
+#, fuzzy, python-format
+msgid ""
+"\n"
+"File: <%s> has been changed ! \n"
+"\n"
+"Do you want to save it?\n"
+msgstr ""
+"%s er ændret.\n"
+"Vil du gemme den?"
+
+#: src/app/scripts/create_spiral.py:34
+msgid "Create Spiral"
+msgstr "Lav spiral"
+
+#: src/app/scripts/create_spiral.py:39
+msgid "Rotations"
+msgstr "Rotationer"
+
+#: src/app/scripts/create_spiral.py:46
+#: src/app/scripts/create_star.py:106
+msgid "Radius"
+msgstr "Radius"
+
+#: src/app/scripts/create_spiral.py:91
+msgid "Spiral"
+msgstr "Spiral"
+
+#: src/app/scripts/create_spiral.py:92
+#: src/app/scripts/create_star_outline.py:86
+msgid "Create Objects"
+msgstr "Lav objekter"
+
+#: src/app/scripts/create_star.py:68
+#: src/app/scripts/create_star.py:161
+#: src/app/scripts/create_star_outline.py:30
+msgid "Create Star"
+msgstr "Lav stjerne"
+
+#: src/app/scripts/create_star.py:92
+#: src/app/scripts/create_star_outline.py:35
+msgid "Corners"
+msgstr "Hjørner"
+
+#: src/app/scripts/create_star.py:99
+msgid "Steps"
+msgstr "Trin"
+
+#: src/app/scripts/create_star_outline.py:42
+msgid "Outer Radius"
+msgstr "Ydre radius"
+
+#: src/app/scripts/create_star_outline.py:49
+msgid "Inner Radius"
+msgstr "Indre radius"
+
+#: src/app/scripts/create_star_outline.py:85
+msgid "Star Outline"
+msgstr "Stjernekontur"
+
+#: src/app/scripts/export_raster.py:51
+msgid "Choose Raster Parameters"
+msgstr "Vælg rasterparametre"
+
+#: src/app/scripts/export_raster.py:56
+msgid "ppi"
+msgstr "ppi"
+
+#: src/app/scripts/export_raster.py:63
+msgid "w. Transparency"
+msgstr "med gennemsigtighed"
+
+#: src/app/scripts/export_raster.py:70
+msgid "use BB information"
+msgstr "brug BB-information"
+
+#: src/app/scripts/export_raster.py:198
+msgid "Portable Pixmap"
+msgstr "Portabel pixmap"
+
+#: src/app/scripts/export_raster.py:199
+msgid "Portable Graymap"
+msgstr "Portabel gråmap"
+
+#: src/app/scripts/export_raster.py:200
+msgid "Jpeg"
+msgstr "Jpeg"
+
+#: src/app/scripts/export_raster.py:201
+msgid "Portable Network Graphics"
+msgstr "Portable Network Graphics (PNG)"
+
+# ../Script/export_raster.py:220 :233 :239
+#: src/app/scripts/export_raster.py:224
+#: src/app/scripts/export_raster.py:237
+#: src/app/scripts/export_raster.py:243
+msgid "Export Raster"
+msgstr "Eksportér raster"
+
+#: src/app/scripts/export_raster.py:236
+#, python-format
+msgid "unknown extension %s"
+msgstr "ukendt udvidelse %s"
+
+#: src/app/scripts/export_raster.py:250
+msgid "Export Raster Alpha (100ppi)"
+msgstr "Eksportér rasteralfa (100 ppi)"
+
+#: src/app/scripts/reload_image.py:76
+msgid "Reload Image"
+msgstr "Genindlæs billede"
+
+#: src/app/scripts/simple_separation.py:50
+msgid ""
+"The drawing contains unsupported fill or line patterns. Only solid\n"
+"colors are supported.\n"
+msgstr "Tegningen indeholder fyldnings- eller linjemønstre som ikke understøttes. Kun fyldte farver understøttes.\n"
+
+#: src/app/scripts/simple_separation.py:55
+msgid "The drawing contains raster images, which are not supported for separation\n"
+msgstr "Tegningen indeholder rasterbilleder hvis separering ikke understøttes\n"
+
+#: src/app/scripts/simple_separation.py:59
+msgid ""
+"The drawing contains embedded EPS files which are not supported for\n"
+"separation\n"
+msgstr "Tegningen indeholder filer af typen indbygget EPS hvis separering ikke understøttes\n"
+
+#: src/app/scripts/simple_separation.py:137
+#, fuzzy, python-format
+msgid ""
+"The drawing has %d unique colors.\n"
+"Please choose a basename for the separation files.\n"
+"There will be one file for each color with a name of\n"
+"the form basename-XXXXXX.ps where XXXXXX is the\n"
+"hexadecimal color value.\n"
+msgstr ""
+"Tegningen har %d unikke farver.\n"
+"Vælg et basenavn for separeringsfilerne.\n"
+"Der vil være én fil for hver farve med\n"
+"navn på formen basename-XXXXXX.ps hvor XXXXXX er\n"
+"den heksadecimale farveværdi.\n"
+
+#: src/app/scripts/simple_separation.py:164
+msgid "Basename:"
+msgstr "Basenavn:"
+
+# ../Script/simple_separation.py:216 :268
+#: src/app/scripts/simple_separation.py:214
+#: src/app/scripts/simple_separation.py:266
+msgid "Simple Separation"
+msgstr "Simpel separering"
+
+#: src/app/scripts/spread.py:44
+msgid "Spread Horizontal (cascade left)"
+msgstr "Spred vandret (kaskadér til venstre)"
+
+#: src/app/scripts/spread.py:66
+msgid "Spread Horizontal (cascade right)"
+msgstr "Spred vandret (kaskadér til højre)"
+
+#: src/app/scripts/spread.py:89
+msgid "Spread Horizontal (center)"
+msgstr "Spred vandret (centrér)"
+
+#: src/app/scripts/spread.py:114
+msgid "Spread Horizontal (bbox)"
+msgstr "Spred vandret (bbox)"
+
+#: src/app/scripts/spread.py:137
+msgid "Spread Vertical (cascade bottom)"
+msgstr "Spred lodret (kaskadér i bunden)"
+
+#: src/app/scripts/spread.py:160
+msgid "Spread Vertical (cascade top)"
+msgstr "Spred lodret (kaskadér i toppen)"
+
+#: src/app/scripts/spread.py:183
+msgid "Spread Vertical (center)"
+msgstr "Spred lodret (centrér)"
+
+#: src/app/scripts/spread.py:209
+msgid "Spread Vertical (bbox)"
+msgstr "Spred lodret (bbox)"
+
+#: src/app/UI/cc/ccenterdialog.py:31
+msgid "sK1 Preferences"
+msgstr ""
+
+#: src/app/UI/cc/ccenterdialog.py:83
+msgid "Restore Defaults"
+msgstr ""
+
+#: src/app/UI/cc/ccenterdialog.py:134
+msgid "Preferences"
+msgstr ""
+
+#: src/app/UI/cc/prefpanel.py:17
+msgid "Preference Panel"
+msgstr ""
+
+#: src/app/UI/context/ellipse_panel.py:63
+#, fuzzy
+msgid " Start: "
+msgstr "Vælg start"
+
+#: src/app/UI/context/ellipse_panel.py:68
+msgid ""
+"The angle (in degrees) from the horizontal\n"
+"to the arc's start point"
+msgstr ""
+
+#: src/app/UI/context/ellipse_panel.py:70
+msgid " End: "
+msgstr ""
+
+#: src/app/UI/context/ellipse_panel.py:75
+msgid ""
+"The angle (in degrees) from the horizontal\n"
+"to the arc's end point"
+msgstr ""
+
+#: src/app/UI/context/ellipse_panel.py:78
+#, fuzzy
+msgid "Reset angles"
+msgstr "Fjern håndtag"
+
+#: src/app/UI/context/ellipse_panel.py:82
+msgid "Swap angles"
+msgstr ""
+
+#: src/app/UI/context/ellipse_panel.py:89
+#, fuzzy
+msgid "to Arc"
+msgstr "Bue"
+
+#: src/app/UI/context/ellipse_panel.py:93
+#, fuzzy
+msgid "to Chord"
+msgstr "Korde"
+
+#: src/app/UI/context/ellipse_panel.py:97
+#, fuzzy
+msgid "to Pie"
+msgstr "Ingen linje"
+
+#: src/app/UI/context/font_panel.py:41
+#, fuzzy
+msgid "Font name"
+msgstr "Skrifttypestørrelse"
+
+#: src/app/UI/context/font_panel.py:52
+#, fuzzy
+msgid "Font style"
+msgstr "Skrifttypesstil:"
+
+#: src/app/UI/context/font_panel.py:63
+#, fuzzy
+msgid "Font size"
+msgstr "Skrifttypestørrelse"
+
+#: src/app/UI/context/font_panel.py:77
+#, fuzzy
+msgid "Bold"
+msgstr "Farvetoning"
+
+#: src/app/UI/context/font_panel.py:82
+msgid "Italic"
+msgstr ""
+
+#: src/app/UI/context/font_panel.py:155
+#, fuzzy
+msgid "Set Font Properties"
+msgstr "Sæt egenskaber"
+
+#: src/app/UI/context/group_panel.py:21
+msgid "Group"
+msgstr "Gruppér"
+
+#: src/app/UI/context/group_panel.py:34
+#, fuzzy
+msgid "Combine"
+msgstr "Fortsæt"
+
+#: src/app/UI/context/group_panel.py:36
+msgid "Split"
+msgstr ""
+
+#: src/app/UI/context/guides_panel.py:24
+msgid "Add page frame"
+msgstr ""
+
+#: src/app/UI/context/guides_panel.py:27
+msgid "Add guides for page center"
+msgstr ""
+
+#: src/app/UI/context/guides_panel.py:34
+msgid "Add guides across page border"
+msgstr ""
+
+#: src/app/UI/context/guides_panel.py:58
+#, fuzzy
+msgid "Remove all guides"
+msgstr "Fjern stil %s"
+
+#: src/app/UI/context/jump_panel.py:31
+msgid " Jump:"
+msgstr ""
+
+#: src/app/UI/context/nodeedit_panel.py:34
+#, fuzzy
+msgid "Insert node"
+msgstr "Indsæt noder"
+
+#: src/app/UI/context/nodeedit_panel.py:37
+#, fuzzy
+msgid "Remove nodes"
+msgstr "Fjern stil %s"
+
+#: src/app/UI/context/nodeedit_panel.py:45
+#, fuzzy
+msgid "Join selected nodes"
+msgstr "Fjern noder"
+
+#: src/app/UI/context/nodeedit_panel.py:48
+msgid "Break path at selected nodes"
+msgstr ""
+
+#: src/app/UI/context/nodeedit_panel.py:56
+msgid "Make selected nodes corner"
+msgstr ""
+
+#: src/app/UI/context/nodeedit_panel.py:59
+msgid "Make selected nodes smooth"
+msgstr ""
+
+#: src/app/UI/context/nodeedit_panel.py:62
+msgid "Make selected nodes symmetric"
+msgstr ""
+
+#: src/app/UI/context/nodeedit_panel.py:70
+msgid "Make selected segments lines"
+msgstr ""
+
+#: src/app/UI/context/nodeedit_panel.py:73
+msgid "Make selected segments curves"
+msgstr ""
+
+#: src/app/UI/context/nodeedit_panel.py:81
+#, fuzzy
+msgid "Select all nodes in path"
+msgstr "Markér alle noder"
+
+#: src/app/UI/context/page_panel.py:19
+msgid "<Custom Size>"
+msgstr ""
+
+#: src/app/UI/context/page_panel.py:33
+#, fuzzy
+msgid "Page: "
+msgstr "Sidestørrelse:"
+
+#: src/app/UI/context/page_panel.py:50
+msgid "  H: "
+msgstr ""
+
+#: src/app/UI/context/page_panel.py:56
+msgid "  V: "
+msgstr ""
+
+#: src/app/UI/context/rectangle_panel.py:26
+msgid " Rx: "
+msgstr ""
+
+#: src/app/UI/context/rectangle_panel.py:31
+msgid "Horizontal radius of rounded corners"
+msgstr ""
+
+#: src/app/UI/context/rectangle_panel.py:33
+msgid " Ry: "
+msgstr ""
+
+#: src/app/UI/context/rectangle_panel.py:38
+msgid "Vertical radius of rounded corners"
+msgstr ""
+
+#: src/app/UI/context/rotation_panel.py:25
+#, fuzzy
+msgid " Rotate: "
+msgstr "Rotér mod uret."
+
+#: src/app/UI/context/text_prop_panel.py:33
+msgid "Distance between words"
+msgstr ""
+
+#: src/app/UI/context/text_prop_panel.py:42
+msgid "Distance between lines"
+msgstr ""
+
+#: src/app/UI/context/text_prop_panel.py:51
+msgid "Distance between characters"
+msgstr ""
+
+#: src/app/UI/context/text_prop_panel.py:68
+#, fuzzy
+msgid "Set Text properties"
+msgstr "Sæt egenskaber"
+
+#: src/app/UI/context/textalign_panel.py:29
+msgid "Left alignment"
+msgstr ""
+
+#: src/app/UI/context/textalign_panel.py:33
+msgid "Center alignment"
+msgstr ""
+
+#: src/app/UI/context/textalign_panel.py:37
+msgid "Right alignment"
+msgstr ""
+
+#: src/app/UI/context/textalign_panel.py:57
+#, fuzzy
+msgid "Set Text Alignment"
+msgstr "Sæt kontur"
+
+#: src/app/UI/context/unit_panel.py:27
+msgid " Units: "
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:25
+msgid "About sK1"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:46
+#, python-format
+msgid "Uses libraries: Tcl/Tk %s; Python %s"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:77
+msgid "Illustration program for prepress"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:116
+msgid ""
+"\n"
+"To report bugs please use project bugtracker: https://bugs.launchpad.net/sk1/.\n"
+"\n"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:117
+msgid ""
+"Igor Novikov\n"
+"   igor.e.novikov@gmail.com\n"
+"   Project Leader\n"
+"\n"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:118
+msgid ""
+"Maxim Barabash\n"
+"   maxim.s.barabash@gmail.com\n"
+"   Designer\n"
+"\n"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:119
+msgid ""
+"Acknowledgments:\n"
+"=======================================\n"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:120
+msgid ""
+"Valek Fillipov\n"
+"   CDR format reverse engineering\n"
+"\n"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:121
+msgid ""
+"Alexandre Prokoudine\n"
+"   alexandre.prokoudine@gmail.com\n"
+"   Information support (http://linuxgraphics.ru)"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:147
+msgid ""
+"\n"
+"The project is not localized yet.\n"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:148
+msgid "We plan to provide localization resources for next version\n"
+msgstr ""
+
+#: src/app/UI/dialogs/aboutdlg.py:149
+msgid "So if you wish joining to sK1 team as a localizator, just contact us!"
+msgstr ""
+
+#: src/app/UI/dialogs/deletepagedlg.py:25
+#, fuzzy
+msgid "Delete page"
+msgstr "Fjern lag"
+
+#: src/app/UI/dialogs/deletepagedlg.py:41
+#, fuzzy
+msgid "Delete page No.: "
+msgstr "Fjern noder"
+
+#: src/app/UI/dialogs/deletepagedlg.py:67
+#: src/app/UI/dialogs/gotopagedlg.py:67
+#: src/app/UI/dialogs/insertpagedlg.py:93
+#: src/app/UI/dialogs/insertpagedlg.py:97
+msgid "Error"
+msgstr ""
+
+#: src/app/UI/dialogs/deletepagedlg.py:67
+#: src/app/UI/dialogs/gotopagedlg.py:67
+#: src/app/UI/dialogs/insertpagedlg.py:93
+msgid "Incorrect page number!"
+msgstr ""
+
+#: src/app/UI/dialogs/gotopagedlg.py:41
+msgid "Go to page No.: "
+msgstr ""
+
+#: src/app/UI/dialogs/insertpagedlg.py:25
+#, fuzzy
+msgid "Insert pages"
+msgstr "Indsæt noder"
+
+#: src/app/UI/dialogs/insertpagedlg.py:42
+#, fuzzy
+msgid "Insert: "
+msgstr "Indsæt noder"
+
+#: src/app/UI/dialogs/insertpagedlg.py:47
+msgid " page(s)"
+msgstr ""
+
+#: src/app/UI/dialogs/insertpagedlg.py:61
+#, fuzzy
+msgid "Before "
+msgstr "Kant"
+
+#: src/app/UI/dialogs/insertpagedlg.py:63
+msgid "After "
+msgstr ""
+
+#: src/app/UI/dialogs/insertpagedlg.py:66
+msgid " page No.: "
+msgstr ""
+
+#: src/app/UI/dialogs/insertpagedlg.py:97
+msgid "Incorrect number of pages!"
+msgstr ""
+
+#: src/app/UI/pluginpanels/pbrowser.py:22
+msgid "Plugin Browser"
+msgstr ""
+
+#: src/app/UI/pluginpanels/pbrowser.py:43
+msgid "Plugins"
+msgstr ""
+
+#: src/app/UI/pluginpanels/pbrowser.py:44
+#, fuzzy
+msgid "Object properties"
+msgstr "Sæt egenskaber"
+
+#: src/app/UI/pluginpanels/pbrowser.py:46
+#, fuzzy
+msgid "Transformation"
+msgstr "Fjern transformering"
+
+#: src/app/UI/pluginpanels/pbrowser.py:47
+msgid "Shaping"
+msgstr ""
+
+#: src/app/UI/pluginpanels/pbrowser.py:49
+#, fuzzy
+msgid "Extentions"
+msgstr "Rotationer"
+
+#: src/app/UI/widgets/colorchooser.py:87
+msgid ""
+"Empty pattern selected,\n"
+"i.e. object will not be filled"
+msgstr ""
+
+#: src/app/UI/widgets/colordigitizer.py:239
+#, fuzzy
+msgid "Color name:"
+msgstr "Farve"
+
+# ../Script/export_raster.py:220 :233 :239
+#: src/app/UI/widgets/colorspacesel.py:14
+#, fuzzy
+msgid "Empty pattern"
+msgstr "Eksportér raster"
+
+#: src/app/UI/widgets/colorspacesel.py:15
+#: src/app/UI/pluginpanels/extentions/csconverter_plugin.py:24
+msgid "RGB color"
+msgstr ""
+
+#: src/app/UI/widgets/colorspacesel.py:16
+#: src/app/UI/pluginpanels/extentions/csconverter_plugin.py:25
+#, fuzzy
+msgid "CMYK color"
+msgstr "Farve"
+
+#: src/app/UI/widgets/colorspacesel.py:17
+#, fuzzy
+msgid "Spot color"
+msgstr "Vælg farve"
+
+#: src/app/UI/widgets/colorspacesel.py:18
+msgid "Registration Black"
+msgstr ""
+
+#: src/app/UI/widgets/colorspacesel.py:36
+#: src/app/UI/pluginpanels/extentions/csconverter_plugin.py:41
+msgid "Colorspace: "
+msgstr ""
+
+#: src/app/UI/widgets/doctabs.py:206
+msgid "New Document"
+msgstr "Nyt dokument"
+
+#: src/app/UI/widgets/doctabs.py:208
+#, fuzzy
+msgid "Refresh Document"
+msgstr "Nyt dokument"
+
+#: src/app/UI/widgets/doctabs.py:210
+msgid "Save Document"
+msgstr "Gem dokument"
+
+#: src/app/UI/widgets/doctabs.py:212
+#, fuzzy
+msgid "Close Other Documents"
+msgstr "Indsæt dokument"
+
+#: src/app/UI/widgets/doctabs.py:215
+#, fuzzy
+msgid "Close Document"
+msgstr "Nyt dokument"
+
+#: src/app/UI/cc/panels/general.py:19
+#, fuzzy
+msgid "General Options"
+msgstr "Globale alternativer"
+
+#: src/app/UI/cc/panels/general.py:21
+#, fuzzy
+msgid "root"
+msgstr "Blød"
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:23
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:27
+#, fuzzy
+msgid "Selection"
+msgstr "Ingen markering"
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:24
+#, fuzzy
+msgid "Lowermost"
+msgstr "Sænk"
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:25
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:28
+#: src/app/UI/pluginpanels/layout/page_plugin.py:33
+#, fuzzy
+msgid "Page"
+msgstr "Indsæt"
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:47
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:50
+#, fuzzy
+msgid " Relative to "
+msgstr "Relativt til side"
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:57
+msgid " Alignment type "
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:71
+#, fuzzy
+msgid "Align left sides"
+msgstr "Venstrejustér"
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:72
+msgid "Center on vertical axis"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:73
+#, fuzzy
+msgid "Align right sides"
+msgstr "Højrejustér"
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:75
+#, fuzzy
+msgid "Align tops"
+msgstr "Justér mod toppen"
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:76
+msgid "Center on horizontal axis"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:77
+#, fuzzy
+msgid "Align bottoms"
+msgstr "Justér mod bunden"
+
+#: src/app/UI/pluginpanels/effects/align_plugin.py:100
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:106
+#, fuzzy
+msgid "Auto Apply"
+msgstr "Udfør"
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:25
+#, fuzzy
+msgid "Distribute Objects"
+msgstr "Ændr størrelse på objekter"
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:29
+msgid "Edge + Jump"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:38
+msgid "Distribute"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:61
+msgid " Distribute type "
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:76
+msgid "Distribute left sides equidistantly"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:77
+msgid "Distribute centers equidistantly horizontally"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:78
+msgid "Make horizontal gaps between objects equal"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:79
+msgid "Distribute right sides equidistantly"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:81
+msgid "Distribute tops sides equidistantly"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:82
+msgid "Distribute centers equidistantly vertically"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:83
+msgid "Make vertical gaps between objects equal"
+msgstr ""
+
+#: src/app/UI/pluginpanels/effects/distribute_plugin.py:84
+msgid "Distribute bottoms sides equidistantly"
+msgstr ""
+
+#: src/app/UI/pluginpanels/extentions/csconverter_plugin.py:30
+msgid "Color Space Converter"
+msgstr ""
+
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:25
+msgid "Text Find & Replace"
+msgstr ""
+
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:49
+msgid "Find: "
+msgstr ""
+
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:61
+msgid "Replace to: "
+msgstr ""
+
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:67
+#, fuzzy
+msgid " Parameters "
+msgstr "Sæt parametre"
+
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:78
+msgid "Case sensitive"
+msgstr ""
+
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:83
+msgid "Whole word"
+msgstr ""
+
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:88
+msgid "RegExp search"
+msgstr ""
+
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:104
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:112
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:117
+#: src/app/UI/pluginpanels/extentions/find_replace_plugin.py:126
+msgid "Text Replace"
+msgstr ""
+
+#: src/app/UI/pluginpanels/layout/grid_plugin.py:39
+msgid " Grid origin "
+msgstr ""
+
+#: src/app/UI/pluginpanels/layout/grid_plugin.py:60
+msgid " Grid size "
+msgstr ""
+
+#: src/app/UI/pluginpanels/layout/guidelines_plugin.py:30
+#, fuzzy
+msgid "Guidelines"
+msgstr "Trådlinjer"
+
+#: src/app/UI/pluginpanels/layout/guidelines_plugin.py:87
+#, fuzzy
+msgid "Add Horizontal Guide"
+msgstr "Tilføj vandret hjælpelinje"
+
+#: src/app/UI/pluginpanels/layout/guidelines_plugin.py:93
+#, fuzzy
+msgid "Add Vertical Guide"
+msgstr "Tilføj lodret hjælpelinje"
+
+#: src/app/UI/pluginpanels/layout/guidelines_plugin.py:99
+#, fuzzy
+msgid "Delete Guide"
+msgstr "Fjern guidelinje"
+
+#: src/app/UI/pluginpanels/layout/guidelines_plugin.py:129
+#, python-format
+msgid "% 6.*f %s    horizontal"
+msgstr "% 6.*f %s    vandret"
+
+#: src/app/UI/pluginpanels/layout/guidelines_plugin.py:131
+#, python-format
+msgid "% 6.*f %s    vertical"
+msgstr "% 6.*f %s    lodret"
+
+#: src/app/UI/pluginpanels/layout/guidelines_plugin.py:156
+#, fuzzy
+msgid "Y: "
+msgstr "Y:"
+
+#: src/app/UI/pluginpanels/layout/guidelines_plugin.py:158
+#, fuzzy
+msgid "X: "
+msgstr "X:"
+
+#: src/app/UI/pluginpanels/layout/page_plugin.py:111
+msgid "Portrait"
+msgstr "Stående"
+
+#: src/app/UI/pluginpanels/layout/page_plugin.py:117
+msgid "Landscape"
+msgstr "Liggende"
+
+#: src/app/UI/pluginpanels/properties/fill_plugin.py:33
+#, fuzzy
+msgid "Solid Fill"
+msgstr "Ingen fyldning"
+
+#: src/app/UI/pluginpanels/properties/fill_plugin.py:70
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:180
+#: src/app/UI/pluginpanels/properties/outlineprop.py:180
+#, fuzzy
+msgid "Copy From..."
+msgstr "Opdatér fra..."
+
+#: src/app/UI/pluginpanels/properties/fill_plugin.py:74
+msgid "Restore color"
+msgstr ""
+
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:40
+#, fuzzy
+msgid "Gradient Fill"
+msgstr "Sæt fyldning"
+
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:66
+#: src/app/UI/pluginpanels/properties/outlineprop.py:66
+#, fuzzy
+msgid "Color:"
+msgstr "Farve"
+
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:95
+#: src/app/UI/pluginpanels/properties/outlineprop.py:95
+#, fuzzy
+msgid "Line width:"
+msgstr "Linjebredde"
+
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:108
+#: src/app/UI/pluginpanels/properties/outlineprop.py:108
+#, fuzzy
+msgid "Style:"
+msgstr "Stil"
+
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:117
+#: src/app/UI/pluginpanels/properties/outlineprop.py:117
+#, fuzzy
+msgid " Corners: "
+msgstr "Hjørner"
+
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:146
+#: src/app/UI/pluginpanels/properties/outlineprop.py:146
+#, fuzzy
+msgid " Line caps: "
+msgstr "Linjetag"
+
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:184
+#: src/app/UI/pluginpanels/properties/outlineprop.py:184
+#, fuzzy
+msgid "Restore properties"
+msgstr "Sæt egenskaber"
+
+#: src/app/UI/pluginpanels/properties/gradient_fill.py:245
+#: src/app/UI/pluginpanels/properties/outlineprop.py:245
+#, fuzzy
+msgid "Set Outline Properties"
+msgstr "Sæt egenskaber"
+
+#: src/app/UI/pluginpanels/properties/outlinecolor.py:18
+#, fuzzy
+msgid "Outline Color"
+msgstr "Sæt linjefarve"
+
+#: src/app/UI/pluginpanels/properties/outlinecolor.py:31
+#, fuzzy
+msgid "Set Outline Color"
+msgstr "Sæt lagrammefarve"
+
+#: src/app/UI/pluginpanels/properties/outlineprop.py:40
+#, fuzzy
+msgid "Outline Properties"
+msgstr "Sæt egenskaber"
+
+#: src/app/UI/pluginpanels/shaping/base.py:27
+msgid "Two or more objects must be selected"
+msgstr ""
+
+#: src/app/UI/pluginpanels/shaping/base.py:36
+msgid "Paths in polygon objects must be closed"
+msgstr ""
+
+#: src/app/UI/pluginpanels/shaping/base.py:40
+msgid "Only rectangles, ellipses and polygons must be selected"
+msgstr ""
+
+#: src/app/UI/pluginpanels/shaping/divide.py:25
+msgid "Divide"
+msgstr ""
+
+#: src/app/UI/pluginpanels/shaping/divide.py:51
+#: src/app/UI/pluginpanels/shaping/intersect.py:51
+#: src/app/UI/pluginpanels/shaping/trim.py:51
+#: src/app/UI/pluginpanels/shaping/union.py:51
+msgid "Leave originals"
+msgstr ""
+
+#: src/app/UI/pluginpanels/shaping/intersect.py:25
+msgid "Intersection"
+msgstr ""
+
+#: src/app/UI/pluginpanels/shaping/outline.py:27
+#, fuzzy
+msgid "Outline to Curve"
+msgstr "Klip kurve ud"
+
+#: src/app/UI/pluginpanels/shaping/trim.py:25
+msgid "Trim"
+msgstr ""
+
+# src/menus.c:302
+#: src/app/UI/pluginpanels/shaping/union.py:25
+#, fuzzy
+msgid "Union"
+msgstr "Fortryd"
+
+#: src/app/UI/pluginpanels/transform/move_plugin.py:98
+msgid "Absolute Coordinates"
+msgstr ""
+
+#: src/app/UI/pluginpanels/transform/move_plugin.py:105
+#: src/app/UI/pluginpanels/transform/resize_plugin.py:114
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:133
+#: src/app/UI/pluginpanels/transform/scale_plugin.py:116
+#: src/app/UI/pluginpanels/transform/skew_plugin.py:87
+#, fuzzy
+msgid "Basepoint:"
+msgstr "Basenavn:"
+
+#: src/app/UI/pluginpanels/transform/move_plugin.py:127
+#: src/app/UI/pluginpanels/transform/resize_plugin.py:136
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:157
+#: src/app/UI/pluginpanels/transform/scale_plugin.py:138
+#: src/app/UI/pluginpanels/transform/skew_plugin.py:110
+msgid "Apply to Copy"
+msgstr ""
+
+#: src/app/UI/pluginpanels/transform/resize_plugin.py:28
+#: src/app/UI/pluginpanels/transform/resize_plugin.py:184
+#, fuzzy
+msgid "Resize"
+msgstr "Sidestørrelse:"
+
+#: src/app/UI/pluginpanels/transform/resize_plugin.py:109
+#: src/app/UI/pluginpanels/transform/scale_plugin.py:111
+msgid "Proportional"
+msgstr ""
+
+#: src/app/UI/pluginpanels/transform/resize_plugin.py:204
+msgid "Resize&Copy"
+msgstr ""
+
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:36
+#, fuzzy
+msgid "Rotate"
+msgstr "Rotér mod uret."
+
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:83
+#, fuzzy
+msgid " Angle: "
+msgstr "Vinkel"
+
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:89
+#: src/app/UI/pluginpanels/transform/skew_plugin.py:68
+#: src/app/UI/pluginpanels/transform/skew_plugin.py:82
+msgid "deg"
+msgstr ""
+
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:92
+#, fuzzy
+msgid "Center:"
+msgstr "Opret"
+
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:126
+#, fuzzy
+msgid "Absolute Center"
+msgstr "Centrér vandret"
+
+#: src/app/UI/pluginpanels/transform/rotate_plugin.py:222
+#, fuzzy
+msgid "Rotation&Copy"
+msgstr "Rotationer"
+
+#: src/app/UI/pluginpanels/transform/scale_plugin.py:27
+msgid "Scale and Mirror"
+msgstr ""
+
+#: src/app/UI/pluginpanels/transform/scale_plugin.py:198
+msgid "Scale&Copy"
+msgstr ""
+
+#: src/app/UI/pluginpanels/transform/skew_plugin.py:31
+#: src/app/UI/pluginpanels/transform/skew_plugin.py:152
+msgid "Skew"
+msgstr ""
+
+#: src/app/UI/pluginpanels/transform/skew_plugin.py:183
+#, fuzzy
+msgid "Skew&Copy"
+msgstr "Kopiér"
+
+#~ msgid ""
+#~ "Usage:\tskencil [options] [filename]\n"
+#~ "\n"
+#~ "skencil accepts these options:\n"
+#~ "\n"
+#~ "  -h --help\t\tPrint this help message\n"
+#~ "  -d --display=DISPLAY\tUse DISPLAY a X Display\n"
+#~ "  -g --geometry=WxH+X+Y\tThe geometry of the main window in standard X "
+#~ "fashion\n"
+#~ "  --run-script=script   Execute the file script after startup\n"
+#~ "  --version\t\tPrint the version number to stdout\n"
+#~ "\n"
+#~ "for compatibility with other X software skencil also accepts geometry\n"
+#~ "specifications in the standard X format:\n"
+#~ "\n"
+#~ "  -geometry WxH+X+Y\n"
+#~ "\n"
+#~ msgstr ""
+#~ "Brug:\tskencil [flag] [filnavn]\n"
+#~ "\n"
+#~ "skencil accepterer disse flag:\n"
+#~ "\n"
+#~ "  -h --help\t\tVis denne hjælpemeddelelse\n"
+#~ "  -d --display=DISPLAY\tBrug DISPLAY som X-display\n"
+#~ "  -g --geometry=BxH+X+Y\tGeometrien for hovedvinduet på standardform for "
+#~ "X\n"
+#~ "  --run-script=skript   Kør filskriptet efter opstart\n"
+#~ "  --version\t\tUdskriv versionsnumret på standard ud\n"
+#~ "\n"
+#~ "for kompatibilitet med andet X-programmel accepterer skencil også\n"
+#~ "geometrispecifikationer i standardformatet for X:\n"
+#~ "\n"
+#~ "  -geometry BxH+X+Y\n"
+#~ "\n"
+#~ msgid "Cannot load plugin module %s"
+#~ msgstr "Kan ikke indlæse indstiksmodulet %s"
+#~ msgid "Cannot load filter %(name)s"
+#~ msgstr "Kan ikke indlæse filter %(name)s"
+#~ msgid "Cannot load plugin %(name)s.%(attr)s"
+#~ msgstr "Kan ikke indlæse indstiksmodulet %(name)s.%(attr)s"
+#~ msgid ""
+#~ "Cannot list directory %(filename)s\n"
+#~ "%(message)s"
+#~ msgstr ""
+#~ "Kan ikke liste kataloget %(filename)s\n"
+#~ "%(message)s"
+#~ msgid "No plugin-type information in %(filename)s"
+#~ msgstr "Ingen information om indstiksmodultype i %(filename)s"
+#~ msgid "can't read configuration information from %(filename)s"
+#~ msgstr "kan ikke læse konfigurationsinformation fra %(filename)s"
+#~ msgid ""
+#~ "I cannot find the metrics for the font %(ps_name)s.\n"
+#~ "The file %(afm)s is not in the font_path.\n"
+#~ "I'll use the metrics for %(fallback)s instead."
+#~ msgstr ""
+#~ "Jeg kan ikke finde metrikken for skrifttypen %(ps_name)s.\n"
+#~ "Filen %(afm)s findes ikke i skrifttypesøgestien.\n"
+#~ "Jeg vil bruge metrikken for %(fallback)s i stedet."
+#~ msgid ""
+#~ "Cannot list directory %s:%s\n"
+#~ "ignoring it in font_path"
+#~ msgstr ""
+#~ "Kan ikke liste kataloget %s:%s\n"
+#~ "ignorerer den i skrifttypesøgesti"
+#~ msgid "Cannot load sfd file %(filename)s:%(message)s;ignoring it"
+#~ msgstr "Kan ikke indlæse sfd-filen %(filename)s:%(message)s;ignorerer den"
+#~ msgid "I can't find font %(fontname)s. I'll use %(fallback)s instead"
+#~ msgstr ""
+#~ "Jeg kan ikke finde skrifttypen %(fontname)s. Jeg vil bruge %(fallback)s i "
+#~ "stedet"
+#~ msgid "Linked Image `%(filename)s' %(width)d x %(height)d at (%(x)d, %(y)d)"
+#~ msgstr ""
+#~ "Lænket billede \"%(filename)s\" %(width)d × %(height)d ved (%(x)d, %(y)d)"
+#~ msgid "Align"
+#~ msgstr "Justér"
+#~ msgid "Relative To Selection"
+#~ msgstr "Relativ til markering"
+#~ msgid "Relative To Lowermost"
+#~ msgstr "Relativt til laveste"
+#~ msgid "Redraw"
+#~ msgstr "Tegn igen"
+#~ msgid "Curve"
+#~ msgstr "Kurve"
+#~ msgid "Fonts"
+#~ msgstr "Skrifttype"
+#~ msgid "Font Family:"
+#~ msgstr "Skrifttypesfamilie:"
+#~ msgid "Size:"
+#~ msgstr "Størrelse:"
+#~ msgid "Set Font `%s'"
+#~ msgstr "Sæt skrifttypen \"%s\""
+#~ msgid "Set Font Size %.1f"
+#~ msgstr "Sæt skrifttypesstørrelsen %.1f"
+#~ msgid "Origin:"
+#~ msgstr "Oprindelse:"
+#~ msgid "Widths:"
+#~ msgstr "Bredder:"
+#~ msgid "Add H"
+#~ msgstr "Tilføj H"
+#~ msgid "Add V"
+#~ msgstr "Tilføj V"
+#~ msgid "Layers"
+#~ msgstr "Lag"
+#~ msgid "Rename"
+#~ msgstr "Skift navn"
+#~ msgid "Lower Layer"
+#~ msgstr "Sænk lag"
+#~ msgid "Raise Layer"
+#~ msgstr "Løft lag"
+#~ msgid "Move Selection Here"
+#~ msgstr "Flyt markering hertil"
+#~ msgid "Select All Children"
+#~ msgstr "Markér alle børn"
+#~ msgid "Deselect All Children"
+#~ msgstr "Afmarkér alle børn"
+#~ msgid "Name"
+#~ msgstr "Navn"
+#~ msgid "Paper format:"
+#~ msgstr "Papirformat:"
+#~ msgid "Line Style"
+#~ msgstr "Linjestil"
+#~ msgid "None"
+#~ msgstr "Ingen"
+#~ msgid "Open Document"
+#~ msgstr "Åbn dokument"
+#~ msgid "Save as PostScript..."
+#~ msgstr "Gem som PostScript..."
+#~ msgid "Save As PostScript"
+#~ msgstr "Gem som PostScript"
+#~ msgid "Insert Document..."
+#~ msgstr "Indsæt dokument..."
+#~ msgid "The document is empty"
+#~ msgstr "Dokumentet er tomt"
+#~ msgid "Hide Dialogs"
+#~ msgstr "Skjul dialogvindue"
+#~ msgid "Show Dialogs"
+#~ msgstr "Vis dialogvindue"
+#~ msgid "Layers..."
+#~ msgstr "Lag..."
+#~ msgid "Font..."
+#~ msgstr "Skrifttype..."
+#~ msgid "Page Layout..."
+#~ msgstr "Sidelayout..."
+#~ msgid "Curve Commands..."
+#~ msgstr "Kurvekommandoer..."
+#~ msgid "Reload Module..."
+#~ msgstr "Genindlæs modul..."
+#~ msgid "Options..."
+#~ msgstr "Alternativer..."
+#~ msgid "Script"
+#~ msgstr "Skript"
+#~ msgid "Windows"
+#~ msgstr "Vindue"
+#~ msgid ""
+#~ "Skencil (%(version)s)\n"
+#~ "(c) 1996-2005 by Bernhard Herzog\n"
+#~ "\n"
+#~ "Versions:\n"
+#~ "Python:\t%(py)s\tTcl:\t%(tcl)s\n"
+#~ "Tkinter:\t%(tkinter)s\tTk:\t%(tk)s"
+#~ msgstr ""
+#~ "Skencil (%(version)s)\n"
+#~ "© 1996-2005 by Bernhard Herzog\n"
+#~ "\n"
+#~ "Versioner:\n"
+#~ "Python:\t%(py)s\tTcl:\t%(tcl)s\n"
+#~ "Tkinter:\t%(tkinter)s\tTk:\t%(tk)s"
+
+#, fuzzy
+#~ msgid "About Skencil"
+#~ msgstr "Om Sketch"
+#~ msgid "Load Raster/EPS Image..."
+#~ msgstr "Indlæs raster-/EPS-billede..."
+#~ msgid "# Undo Levels:"
+#~ msgstr "# Fortrydelseshistorik:"
+#~ msgid "unlimited"
+#~ msgstr "ubegrænset"
+#~ msgid "Duplication Offset"
+#~ msgstr "Duplikeringsafstand"
+#~ msgid "Hor."
+#~ msgstr "Vand."
+#~ msgid "Vert."
+#~ msgstr "Lod."
+#~ msgid "Default Unit"
+#~ msgstr "Standardenhed"
+#~ msgid "Could not load palette %s; trying mini.spl..."
+#~ msgstr "Kunne ikke indlæse paletten %s, forsøger med mini.spl..."
+#~ msgid "Could not load palette mini.spl; reverting to black&white"
+#~ msgstr "Kunne ikke indlæse paletten mini.slp; går tilbage til sorthvidt"
+#~ msgid "Printer"
+#~ msgstr "Printer"
+#~ msgid "Command"
+#~ msgstr "Kommando"
+#~ msgid "EPS"
+#~ msgstr "EPS"
+#~ msgid "Filename"
+#~ msgstr "Filnavn"
+
+#, fuzzy
+#~ msgid "Skencil/Sketch Document"
+#~ msgstr "Sketch-dokument"
+#~ msgid "JPEG"
+#~ msgstr "JPEG"
+#~ msgid "GIF"
+#~ msgstr "GIF"
+#~ msgid "TIFF"
+#~ msgstr "TIFF"
+#~ msgid "Windows / OS/2 Bitmap"
+#~ msgstr "Windows- / OS/2-bitmapsbillede"
+#~ msgid "PCX"
+#~ msgstr "PCX"
+#~ msgid "Ok"
+#~ msgstr "O.K."
+#~ msgid "Adobe Illustrator"
+#~ msgstr "Adobe Illustrator"
+#~ msgid "Vector patterns not supported. Using black"
+#~ msgstr "Vektormønstre understøttes ikke. Bruger sort"
+#~ msgid "Gradient ColorStyle %d not yet supported.substituted black"
+#~ msgstr ""
+#~ "Farveskala-ColorStyle %d understøttes ikke endnu. Erstattet med sort"
+#~ msgid "Unknown ColorStyle %d"
+#~ msgstr "Ukendt ColorStyle %d"
+#~ msgid "less than two color stops in gradient"
+#~ msgstr "færre end to farvestop i farveskalaen"
+#~ msgid "Unknown gradient type %d"
+#~ msgstr "Ukendt farveskalatype %d"
+#~ msgid "Multiple Master fonts not supported. Using Times Roman"
+#~ msgstr "Flere hovedskrifttyper understøttes ikke. Bruger Times Roman"
+#~ msgid "Additional encoding ignored"
+#~ msgstr "Yderligere kodning ignoreret"
+#~ msgid "Area text not supported"
+#~ msgstr "Areatext understøttes ikke"
+#~ msgid "No font %s."
+#~ msgstr "Ingen skrifttype %s."
+#~ msgid "Only images with 1 or 3 components and 8 bits/component supported"
+#~ msgstr ""
+#~ "Kun billeder med 1 eller 3 komponenter og 8 bitkomponent understøttes"
+#~ msgid "Bzipped Files"
+#~ msgstr "Bzippede filer"
+#~ msgid "Color model %s not implemented. Using black"
+#~ msgstr "Farvemodellen %s understøttes ikke. Bruger sort"
+
+# Mærkligt, varfor antager man ikke det måttsystem som er normalest i verden?
+#~ msgid "Unknown unit specification %d, assuming inches"
+#~ msgstr "Ukendt enhedsspecifikation %d, antager tommer"
+#~ msgid "Invalid image specification"
+#~ msgstr "Ugyldig billedspecifikation"
+#~ msgid "fill type 'monochrome-bitmap' not implemented, using solid black"
+#~ msgstr ""
+#~ "fyldningstypen \"monochrome-bitmap\" er ikke implementeret, bruger "
+#~ "ensfarvet sort"
+#~ msgid "fill type 'texture' not implemented, using solid black"
+#~ msgstr ""
+#~ "fyldningstypen \"texture\" er ikke implementeret, bruger ensfarvet sort"
+#~ msgid "fill type %d not implemented, using solid black"
+#~ msgstr "fyldningstypen %d er ikke implementeret, bruger ensfarvet sort"
+#~ msgid "Lens specification ignored"
+#~ msgstr "Linsespecifikation ignoreret"
+#~ msgid "Canvas specification ignored"
+#~ msgstr "Canvas-specifikation ignoreret"
+#~ msgid "Texture fill not implemented, using solid black"
+#~ msgstr "Teksturfyldning er ikke implementeret, bruger ensfarvet sort"
+# Hmm? Nogen som begriper?
+#~ msgid "Substituting radial gradient for square gradient"
+#~ msgstr "Erstatter firkantsfarvetoning med radial farvetoning"
+#~ msgid "Image for twocolor fill is not 1 bit deep"
+#~ msgstr "Billede for tofarvefyldning er ikke 1 bit dyb"
+#~ msgid "Unexpected end of file"
+#~ msgstr "Uventet filslut"
+#~ msgid "Drawfile"
+#~ msgstr "Tegningsfil"
+#~ msgid "Gzipped Files"
+#~ msgstr "Gzippede filer"
+#, fuzzy
+#~ msgid ""
+#~ "The file was created by a newer version of Skencil or Sketch, there might "
+#~ "be inaccuracies."
+#~ msgstr ""
+#~ "Filen oprettedes af en nyere version af Sketch, der kan forekomme "
+#~ "unøjagtigheder."
+
